@@ -1,0 +1,181 @@
+# id|question|answers in the order of the Polish base ("=" means the same as in Polish)|fun fact
+kinga-01|What did Saint Kinga throw into the shaft of a Hungarian mine, according to legend?|Her engagement ring|Her crown|A golden comb|The key to the treasury|The ring was only to be found again in Poland.
+kinga-02|Where was Kinga’s ring found?|In the first block of salt|In a pike’s belly|In a magpie’s nest|In a loaf of bread|That’s why statues of Kinga so often come with a lump of salt.
+kinga-03|Which country did Kinga come from?|Hungary|Bohemia|Bavaria|Denmark|She was born in Esztergom, the old capital of the Hungarian kings.
+kinga-04|Whose daughter was Saint Kinga?|King Béla IV’s|King Louis of Hungary’s|Emperor Charles IV’s|King Wenceslaus II’s|Her sisters included Margaret and Jolenta, who were also raised to the altars.
+kinga-05|Who was Kinga’s husband?|Bolesław the Chaste|Casimir the Great|Leszek the Black|Władysław the Elbow-high|They were betrothed when Kinga was five.
+kinga-06|What dowry did Kinga ask her father for, to give to her new country?|Salt|Horses|Silver|Wine|Gold and jewels reminded her of human tears.
+kinga-07|In which region was the mine that Kinga was given in the legend?|Maramureș|Dalmatia|Moravia|Styria|There are still great salt mines there, on both sides of the Romanian-Ukrainian border.
+kinga-08|Who did Kinga bring to Poland to look for salt?|Hungarian miners|Venetian merchants|Greek monks|Tatar captives|They started digging at the spot she pointed out.
+kinga-09|In which chamber do salt figures act out the finding of the ring?|The Janowice Chamber|The Warszawa Chamber|The Michałowice Chamber|The Staszic Chamber|It’s one of the first stops where the guide gets to tell a good story.
+kinga-10|Which convent did Kinga enter after her husband’s death?|The Poor Clares in Stary Sącz|The Norbertines in Zwierzyniec|The Benedictines in Staniątki|The Carmelites in Kraków|She founded the convent herself and then moved in.
+kinga-11|Who declared Kinga a saint?|John Paul II|Pius XII|Francis|Benedict XVI|It happened in Stary Sącz on 16 June 1999.
+kinga-12|When is Saint Kinga’s feast day, a big celebration in the mine?|24 July|4 December|15 August|19 March|It’s the anniversary of her death in 1292.
+kinga-13|Kinga is the patron saint of salt miners.|The most beautiful chapel in the mine bears her name.
+kinga-14|According to legend, the first block with the ring was split open by the Wawel Dragon.|Miners split it. The dragon has a different legend and different stomach troubles.
+kinga-15|Kinga and her husband took vows of chastity.|Hence Bolesław’s nickname: the Chaste.
+skarbnik-01|Who is Skarbnik, the Treasurer?|The good spirit of the mine|The ticket cashier|An underground dragon|The king of the gnomes|He guards the salt treasures and warns the miners.
+skarbnik-02|What does it mean when Skarbnik appears in a gallery?|Danger|The end of the shift|A big lottery win|Rain on the surface|A sensible miner asked no questions and left.
+skarbnik-03|What does Skarbnik look like, according to miners?|An old man with a long grey beard|A young knight|A black dog|A ball of fire|He wears a dark hooded cloak and often carries a lamp.
+skarbnik-04|Since when has Skarbnik had his own chamber with salt figures?|Since 1968|Since 1492|Since 1815|Since 2015|Miners carved the figures. The tenant had waited a few centuries for his own address.
+skarbnik-05|Which salt spirit in a white dress wanders through the legends of Wieliczka?|Bieliczka|Balladyna|Goplana|Świtezianka|Also known as the White Lady. She has black hair and the patience of a stone.
+skarbnik-06|What did Bieliczka create while waiting for the miner she loved?|Salt growths and crystals|Embroidered shawls|Mourning songs|Wooden toys|That’s how legend explains the white decorations on the walls.
+skarbnik-07|What happened to Bieliczka when the miner carried her out of the mine?|She crumbled into salt|She turned into a dove|She flew off on a broom|She slept for a hundred years|She grew heavier with every step, and at the exit only salt was left.
+skarbnik-08|What was the name of the miner who wanted to carry Bieliczka to the surface?|Michałek|Janko|Waligóra|Dratewka the Cobbler|Love can be heavy. This one literally was.
+skarbnik-09|Which little creatures work with tiny picks in the Kunegunda gallery?|Gnomes|House-elves|Elves|Trolls|The salt figures were carved in the early 20th century by the miner Józef Markowski.
+skarbnik-10|What are the gnomes of Wieliczka called in Beata Kołodziej’s book?|Soliludki|Kopaczki|Bałwanki|Solniczki|It’s the diary of a gnome from a land called Solilandia.
+skarbnik-11|What does Skarbnik reward miners for in the legends?|Honesty and a kind heart|Running fast|The loudest singing|The longest beard|The boy who shared his wages came out best of all.
+skarbnik-12|In the legends Skarbnik dislikes whistling, swearing and greed.|Underground etiquette is short but firm.
+skarbnik-13|Skarbnik is a job the mine is currently advertising.|The position has been filled for several hundred years.
+skarbnik-14|Where did a salt figure of Skarbnik travel in 2000 to promote Poland?|To the Expo in Hanover|To the Olympics in Sydney|To the Vatican|To Disneyland Paris|What a salt figure needs most on a trip like that is dry weather.
+skarbnik-15|In the legends Skarbnik is sometimes a father too.|In one of the stories Bieliczka is his daughter.
+poczatki-01|What was there millions of years ago where the mine is today?|A sea|A volcano|An icy desert|A rainforest|It dried up and left the salt behind.
+poczatki-02|Roughly how old is the salt of Wieliczka?|About 13.5 million years|About 13,500 years|About 200 million years|About 2 billion years|The dinosaurs were long gone and people hadn’t turned up yet.
+poczatki-03|In which geological epoch did the Wieliczka deposit form?|The Miocene|The Jurassic|The Permian|The Cambrian|Most other Polish deposits, such as Kłodawa, are far older and date from the Permian.
+poczatki-04|How did people near Wieliczka get salt before there was a mine?|They boiled brine|They licked it off rocks|They gathered it from trees|They imported it from Venice|The water evaporated and the salt stayed at the bottom of the pot.
+poczatki-05|In which period did salt-making begin around Wieliczka?|The Neolithic|The Iron Age|Roman times|The Middle Ages|That was about six thousand years ago.
+poczatki-06|Where near Wieliczka were the oldest salt-making tools in Central Europe found?|Barycz|Tyniec|Biskupin|Ojców|Clay pots, channels and tanks made up a real prehistoric factory.
+poczatki-07|What was Wieliczka called in Latin in the oldest documents?|Magnum Sal|Alba Longa|Terra Salis|Mare Nostrum|It means “Great Salt”.
+poczatki-08|Which words does the name Wieliczka come from?|Great Salt|Great Counting|Great Lech|Years of work|People once said “Wielka Sól”, and in time just “Wieliczka”.
+poczatki-09|How, according to historians, was rock salt discovered in Wieliczka?|While digging a well|Thanks to an old treasure map|While building a castle|While ploughing a field|The brine springs were weakening, so people dug deeper and deeper until the spade hit salt.
+poczatki-10|Where in Poland was rock salt found earlier than in Wieliczka?|Bochnia|Kłodawa|Inowrocław|Ciechocinek|It happened in 1248. Wieliczka followed a few decades later.
+poczatki-11|Why did they stop boiling salt in Wieliczka in 1724?|They ran out of firewood|The springs dried up|The Pope banned it|The saltworks burned down|The surrounding forests had simply gone up in smoke under the pans.
+poczatki-12|What is the vessel for boiling salt called?|A pan|A vat|A retort|An alembic|Metal pans replaced clay pots in the 11th century.
+poczatki-13|The oldest salt in Wieliczka is really a dried-up sea.|Lick the wall and you’re drinking a sea from millions of years ago. Dry.
+poczatki-14|In the Wieliczka deposit the salt lies in neat, flat layers like a cake.|The advancing Carpathians folded it and broke it into blocks.
+poczatki-15|What is one of the types of Wieliczka salt called?|Spiza salt|Marble salt|Sapphire salt|Pearl salt|There are also green salt and shaft salt. Each has its own name and character.
+krolewska-kasa-01|How much of the royal income came from salt in the days of Casimir the Great?|About a third|About a hundredth|Almost all of it|About a twentieth|Salt paid for castles, an army and a university.
+krolewska-kasa-02|Which king granted the statute of the Kraków saltworks in 1368?|Casimir the Great|Władysław Jagiełło|Sigismund the Old|Bolesław the Brave|The document set out the rules of work, management and salt trading.
+krolewska-kasa-03|What was a salt mine or salt business called in old Polish?|Żupa|Huta|Manufaktura|Folwark|The museum in the mine is still called the Kraków Saltworks Museum, or Muzeum Żup.
+krolewska-kasa-04|Who ran the saltworks on the king’s behalf?|The żupnik|The hetman|The cup-bearer|The burgrave|He had power, a castle and an awful lot of barrels to count.
+krolewska-kasa-05|Which university was supported by income from salt?|The Kraków Academy|The University of Padua|The Zamość Academy|The University of Vienna|Students owe a great deal to the salt cellar.
+krolewska-kasa-06|What did Casimir the Great found for the miners of Wieliczka in 1363?|A hospital|A theatre|A steam bath|A brewery|Mining supplied it with patients, no advertising needed.
+krolewska-kasa-07|When did Wieliczka receive its town charter?|In 1290|In 1025|In 1410|In 1569|It was granted by Duke Przemysł II, who later became king.
+krolewska-kasa-08|What is the oldest surviving shaft of the mine called, from the days of Casimir the Great?|Regis|Daniłowicz|Kościuszko|Górsko|It’s Latin for “royal”. Today the Miners’ Route starts here.
+krolewska-kasa-09|Whose name does the shaft where the Tourist Route begins bear?|The saltworks manager Daniłowicz|King Sigismund|The painter Matejko|General Kościuszko|Mikołaj Daniłowicz ran the mine in the 17th century.
+krolewska-kasa-10|Who drew the first maps of the Wieliczka mine?|Martin German|Nicolaus Copernicus|Veit Stoss|Johannes Hevelius|He was a Swede, and the maps were published in Gdańsk. The king was delighted.
+krolewska-kasa-11|Who took over the mine after the First Partition of Poland?|Austria|Prussia|Russia|Sweden|Imperial management lasted almost 150 years from 1772.
+krolewska-kasa-12|Which building in Wieliczka houses a museum with a collection of salt cellars?|The Saltworks Castle|The town hall|The former synagogue|The railway station|For centuries the mine was run from here.
+krolewska-kasa-13|In old Poland salt was sometimes called white gold.|Without it there would have been no meat, herring or cabbage in winter.
+krolewska-kasa-14|From the very beginning the Wieliczka mine belonged to the abbey in Tyniec.|The Benedictines had a share in the local salt, but the mine was a royal enterprise.
+krolewska-kasa-15|What did Seweryn Boner give the miners in 1534?|A horn|A sword|A bell|A golden pick|The Horn of the Diggers’ Brotherhood is one of the museum’s greatest treasures.
+praca-01|Which animals worked in the mine for hundreds of years?|Horses|Oxen|Donkeys|Sled dogs|In the 1870s there were about five hundred of them underground.
+praca-02|What was the name of the last mare that worked in the mine?|Baśka|Siwa|Kasztanka|Gwiazda|She came up to the surface in 2002, after thirteen years underground.
+praca-03|What was the machine called that horses drove by walking in circles?|A horse gin|A quern|A capstan|A windmill|In Polish, slaving away is still “working like in a horse gin”.
+praca-04|What is a “bałwan” in Polish miners’ talk?|A huge block of salt|A lazy miner|A broken paraffin lamp|A wooden prop|The word also means snowman. This one weighed up to two tonnes and had no carrot.
+praca-05|Why were the blocks of salt cut into cylinders?|So they could be rolled|So they’d taste better|So they’d float|To match the royal colonnade|The shape also showed whether anyone had nibbled off a piece along the way.
+praca-06|What did a walacz do?|Rolled blocks of salt|Rang the bell|Woke the miners|Took down old walls|He pushed the blocks along wooden runners with a hornbeam pole.
+praca-07|Who was a trybarz?|The horse keeper and driver|A salt seller|A cook|A scribe|He worked with the horses at the gins. Someone had to make sure a circle stayed a circle.
+praca-08|What was the cart called that never barked in the mine?|The Hungarian dog|The Saxon cat|The Polish fox|The Czech wolf|That was the name for a small four-wheeled ore cart.
+praca-09|What do Polish miners call the lift in the shaft?|Szola|Drezyna|Gondola|Kubeł|People once went down on a rope, holding on to a seat and to hope.
+praca-10|What is the hall called where miners’ clothes hang from the ceiling on chains?|The chain changing room|The adit|The lamp room|The crib|The best wardrobe in the world: dry, airy and nobody goes through your pockets.
+praca-11|What did miners use for light in the 17th century?|Small lamps filled with tallow|Fireflies in a jar|Carbide lamps|Pitch torches|Carbide only arrived around 1900.
+praca-12|What are the wooden stacks of beams that hold up the roof called?|Cribs|Looms|Bolts|Lecterns|Wood in salt hardly rots, it only gets harder.
+praca-13|Which type of horse gin hauled salt from the greatest depth?|The Hungarian|The Polish|The Saxon|The Swedish|It could handle over two tonnes and depths of more than three hundred metres.
+praca-14|The old Wieliczka mine was a prison to which convicts were sent.|The miners were free people and were paid for their work.
+praca-15|Poland’s first known woman surgeon worked in Wieliczka.|Magdalena Bendzisławska received a royal privilege in 1697 and treated the miners.
+zywioly-01|Which gas was the most dangerous in the mine because it exploded?|Methane|Oxygen|Nitrogen|Helium|It gathered under the roof and waited for somebody’s lamp.
+zywioly-02|Who were the “penitents” in the mine?|Miners who burned off gas|Convicted prisoners|Barefoot monks|Tourists without a ticket|They got the name because they crawled along the ground like repentant sinners.
+zywioly-03|Why did the penitents wear wet clothes?|So as not to catch fire|To weigh less|To slide better|Because they hadn’t dried in time|They also had long poles with fire at the end and nerves of steel.
+zywioly-04|What is the chamber called where salt figures show the penitents at work?|Spalone (Burnt)|Gorące (Hot)|Popielisko (Ashes)|Smolarnia (Tar Kiln)|The figures have been on duty for half a century and not one has broken a sweat.
+zywioly-05|Who painted the mine fire of 1510 and the brave men who went down to fight it?|Jan Matejko|Józef Chełmoński|Jacek Malczewski|Wojciech Gerson|Among the rescuers were the manager Andrzej Kościelecki and the mine master Seweryn Bethman.
+zywioly-06|Why could so much burn in a salt mine?|Because it’s full of wood|Because salt is flammable|Because coal was mined too|Because gunpowder was kept there|Stairs, props, horse gins: there was a whole forest underground.
+zywioly-07|What is more dangerous to a salt mine than fire?|Fresh water|Frost|Mice|Noise|Water dissolves salt, that is the walls, the roof and the floor.
+zywioly-08|In which year did water burst into the Mina gallery and threaten the whole mine?|In 1992|In 1945|In 1978|In 2010|On the surface, railway tracks and land by the monastery sank.
+zywioly-09|Why was the mine put on UNESCO’s list of World Heritage in Danger in 1989?|Damp was destroying the carvings|A metro was planned there|The altar had been stolen|The main shaft had collapsed|Dehumidifiers were installed, and in 1998 it was taken off the list.
+zywioly-10|What happened to the salt figure of a king in the oldest chapel of the mine?|It almost completely dissolved|A candle set it on fire|The Swedes stole it|The horses ate it|Behind the blurred features is said to be Augustus II the Strong.
+zywioly-11|How did miners once get water out of the mine?|In leather bags and buckets|Through a pipe to the Vistula|Through straws|They froze it and carried out the ice|Horse gins and pumps helped, because water never took a day off.
+zywioly-12|What did the Nazis want to set up in the Wieliczka chambers in 1944?|An aircraft parts factory|A vault for paintings|A field hospital|A chemical laboratory|Jewish prisoners were to do the forced labour. Production never started, as the front was approaching.
+zywioly-13|Table salt burns by itself with a bright flame.|At most it can colour a flame yellow, and that’s down to the sodium.
+zywioly-14|The Spalone (Burnt) Chamber owes its name to a fire.|In 1740 the flames consumed all its wooden supports.
+zywioly-15|Brine from the mine is still pumped out today and turned into salt.|You can’t leave a mine alone with water, so evaporated salt is made along the way.
+kaplica-01|What is the floor of Saint Kinga’s Chapel made of?|Salt|Marble|Oak|Granite|It looks like stone tiles, but it’s a single carved rock.
+kaplica-02|How deep is Saint Kinga’s Chapel?|101 metres|14 metres|327 metres|500 metres|Prayers have slightly further to go to heaven from here than from other churches.
+kaplica-03|Who began building Saint Kinga’s Chapel?|The miner Józef Markowski|Veit Stoss|Stanisław Wyspiański|Bartolommeo Berrecci|His brother Tomasz and Antoni Wyrodek worked here later. None of them was an academy-trained sculptor.
+kaplica-04|In which century did work on Saint Kinga’s Chapel begin?|The 19th|The 14th|The 16th|The 21st|Work started in 1896 and went on for decades.
+kaplica-05|Whose famous painting was recreated in salt on the chapel wall?|Leonardo da Vinci’s|Michelangelo’s|Rembrandt’s|Vermeer’s|“The Last Supper” was carved by Antoni Wyrodek.
+kaplica-06|What are the chandeliers in Saint Kinga’s Chapel decorated with?|Salt crystals|Amber|Ice|Murano glass|The salt first had to be purified so it would shine like glass.
+kaplica-07|Roughly how many crystals does the largest chandelier in the chapel have?|Two and a half thousand|A hundred|Half a million|Forty|Nobody sensible suggests washing them with water.
+kaplica-08|Whose salt statue from 1999 stands in Saint Kinga’s Chapel?|John Paul II’s|Józef Piłsudski’s|Frédéric Chopin’s|Casimir the Great’s|It’s said to be the only statue of this pope in the world made of salt.
+kaplica-09|What is the oldest surviving chapel in the mine called, from the late 17th century?|Saint Anthony’s|Saint Florian’s|Saint Barbara’s|Saint Christopher’s|Over the centuries damp has rounded its figures like boiled sweets.
+kaplica-10|Which famous service is held in Saint Kinga’s Chapel on Christmas Eve?|The Shepherds’ Mass|The Resurrection Mass|The Lenten Lamentations|The Rorate Mass|The acoustics are so good that concerts are held in the chapel too.
+kaplica-11|Why is the Chapel of the Holy Cross sometimes called a wandering chapel?|Its altar was moved around|It was set on wheels|It is slowly sliding|Pilgrims built it|Miners had no time to walk far, so the chapel came to them.
+kaplica-12|How high is Saint Kinga’s Chapel at its highest point?|About 12 metres|About 4 metres|About 36 metres|About 60 metres|It’s also 54 metres long, more than many a church above ground.
+kaplica-13|You can get married in Saint Kinga’s Chapel.|Mascara smudged by tears is doubly salty then.
+kaplica-14|Karol Wojtyła visited the mine as pope as well.|He was here as a young man and as a clergyman, but not after he was elected pope.
+kaplica-15|The biggest carvings in Saint Kinga’s Chapel were made by miners, not by masters brought from abroad.|They carved after hours, in the material they knew best.
+krysztaly-01|What shape are salt crystals?|Cubes|Spheres|Stars|Long needles|Take a magnifying glass and look into the salt cellar: nothing but little boxes.
+krysztaly-02|What is the mineral that rock salt is made of called?|Halite|Quartz|Calcite|Gypsum|The name comes from the Greek word for salt.
+krysztaly-03|What is the chemical formula of table salt?|=|Sodium and chlorine are dangerous on their own. Together they end up in soup.
+krysztaly-04|What are the caves in the mine called that are closed to ordinary tourists because huge crystals grow there?|The Crystal Caves|The Snow Caves|The Emerald Caves|The Moss Caves|It’s a nature reserve. The breath of a tour group could harm them.
+krysztaly-05|In which century was the first Crystal Cave found?|The 19th|The 13th|The 17th|The 21st|At first it was taken apart for souvenirs, and only then did people come to their senses.
+krysztaly-06|What are the thin, thread-like salt growths on the walls called?|Saint Kinga’s hair|Skarbnik’s beard|The manager’s moustache|Bieliczka’s lashes|They crumble at a touch, so you admire them with your eyes.
+krysztaly-07|Which “vegetable” grows on the walls of Wieliczka?|Cauliflower|Carrot|Pumpkin|Asparagus|That’s what miners call the bubbly salt growths. There’s also salt pasta and little Christmas trees.
+krysztaly-08|Why are the salt walls of the mine dark grey and not white?|The salt has impurities|Lamps made them dirty|They were painted|They reflect the colour of clothes|There isn’t much of them, but enough to make it look like granite.
+krysztaly-09|What do patients at the underground health resort get treated for?|Respiratory illnesses|Short sight|Broken bones|Fear of heights|People with asthma and allergies breathe air with hardly any pollen in it.
+krysztaly-10|What is treatment deep underground, invented in Wieliczka, called?|Subterraneotherapy|Cryotherapy|Balneoacoustics|Geomancy|The first sanatorium opened in 1964. Just saying the name is a breathing exercise.
+krysztaly-11|Which doctor was already prescribing salt baths in Wieliczka in the 19th century?|Feliks Boczkowski|Tytus Chałubiński|Ludwik Zamenhof|Henryk Jordan|He noticed that miners had lung disease less often. Today he has his own chamber in the mine.
+krysztaly-12|What is the temperature on the Tourist Route all year round?|About 15 °C|About 0 °C|About 28 °C|The same as on the surface|A jumper comes in handy even in July.
+krysztaly-13|What is a graduation tower?|A structure with brine trickling down it|A room for drying lamps|A wooden bridge over a lake|A gym for miners|The one in Wieliczka has stood on the surface since the end of 2014, and the air beside it smells of the sea.
+krysztaly-14|Salt crystals dissolve in water.|That’s why water is an unwelcome guest in the mine.
+krysztaly-15|Tourists may legally chip crystals off the walls as souvenirs.|The shop sells souvenir salt. It’s healthier for the roof that way.
+goscie-01|Which astronomer is traditionally said to have been one of the mine’s first visitors?|Nicolaus Copernicus|Johannes Hevelius|Galileo|Johannes Kepler|He is supposed to have come around 1493, as a student from Kraków.
+goscie-02|What is the big statue of Copernicus in the mine made of?|Salt|Bronze|Lime wood|Concrete|It was put up for the astronomer’s five hundredth birthday, in 1973.
+goscie-03|Which German poet visited Wieliczka in 1790?|Johann Wolfgang Goethe|Heinrich Heine|Friedrich Schiller|Rainer Maria Rilke|He came with the Duke of Weimar, so his statue stands in the Weimar Chamber.
+goscie-04|Which composer visited the mine in July 1829?|Frédéric Chopin|Franz Liszt|Stanisław Moniuszko|Ludwig van Beethoven|He was 19 and had just finished his studies.
+goscie-05|Which marshal has a chamber in the mine with two lakes and a tunnel?|Józef Piłsudski|Edward Rydz-Śmigły|Ferdinand Foch|Józef Poniatowski|Tourists used to cross it by boat.
+goscie-06|Which saint, the patron of the drowning, watches over the lakes in the Piłsudski Chamber?|John of Nepomuk|Florian|Martin of Tours|Giles|The patron of floods and bridges suits a lake perfectly.
+goscie-07|Who did Archduke Franz Karl pretend to be during his visit to the mine, as the story goes?|An ordinary miner|A guide|A horse|Skarbnik|He packed a barrel with salt himself, and the barrel was kept as a souvenir.
+goscie-08|What entertainment was laid on for important guests in the 19th century?|Underground fireworks|Bullfights|A lion show|Balloon races|There was also an orchestra, a boat ride and a descent on a rope called the devil’s ride.
+goscie-09|What carried visitors through the mine from 1868?|A horse-drawn railway|Bicycles|An electric tram|Sedan chairs|It even had its own underground station, named after Gołuchowski.
+goscie-10|Which writer described a labyrinth in “Pharaoh” after visiting Wieliczka?|Bolesław Prus|Henryk Sienkiewicz|Stefan Żeromski|Władysław Reymont|He was here in 1878. Egypt came to him in southern Poland.
+goscie-11|Which Juliusz Machulski film was partly shot in the Wieliczka mine?|“Sexmission”|“Vabank”|“Killer”|“Vinci”|An underground world of the future turned up a hundred metres below Lesser Poland.
+goscie-12|The twins from the Harry Potter films visited the mine with a travel show.|James and Oliver Phelps played Fred and George. This time nothing blew up.
+goscie-13|Chopin gave a concert in the mine on a piano made of salt.|He was just a tourist. Today, though, his music accompanies the light shows.
+goscie-14|Since when have there been books signed by visitors to the mine?|Since 1774|Since 1290|Since 1945|Since 1601|They’re among the oldest “review pages” in tourism. Nobody gave any stars.
+goscie-15|Which tennis star is on the mine’s guest list?|Venus Williams|Martina Hingis|Monica Seles|Steffi Graf|So are George Bush senior, Jim Carrey and Danny DeVito.
+rekordy-01|How many kilometres of galleries does the mine have in all?|About 245|About 25|About 60|About 2,000|That’s roughly the straight-line distance from Kraków to Warsaw.
+rekordy-02|How much of the mine do tourists see?|About 2 percent|About half|Almost all of it|About 20 percent|The rest is left to the miners, Skarbnik and your imagination.
+rekordy-03|How many metres deep is the mine at its deepest point?|327|64|135|1,200|The Eiffel Tower is only a few metres taller.
+rekordy-04|How many levels does the mine have?|Nine|Three|Five|Twenty|Tourists go no deeper than the third.
+rekordy-05|Roughly how many steps are there on the Tourist Route?|Eight hundred|A hundred|Three thousand|Thirty|Almost half of them come right at the start. Luckily they go down.
+rekordy-06|How do tourists get back to the surface after the tour?|In a miners’ lift|Up the stairs|On a moving walkway|By cable car|It’s fast, cramped and dark, just as tradition demands.
+rekordy-07|Which list did the mine join in 1978 together with Kraków’s Old Town?|UNESCO World Heritage|Seven New Wonders of Poland|Guinness World Records|The world’s deepest caves|It was among the first twelve places from all over the world.
+rekordy-08|What did Mateusz Kusznierewicz ride on the underground lake in 2004?|A windsurfing board|A sailing ship|A jet ski|A salt kayak|Big fans supplied the wind.
+rekordy-09|Which flying machine rose into the air in the Staszic Chamber?|A balloon|A helicopter|A glider|An airship with an orchestra|The pilot Mirosław Rękas went up a little over two metres. It was enough for a record.
+rekordy-10|What did somebody dare to do in the Staszic Chamber as the first person ever underground?|A bungee jump|A parachute jump|A wall-of-death motorbike ride|A dive into foam|The chamber is about 36 metres high, so the rope had to be short.
+rekordy-11|Why does a diver need extra weights in a salt lake?|Because salt water pushes them up|Because there’s a strong current|Because the water is hot|Because there’s no gravity underground|In the Barącz Chamber lake it took over thirty kilograms.
+rekordy-12|How much salt is dissolved in a litre of water from the Barącz Chamber lake?|About 320 grams|About 35 grams|About 3 grams|About 2 kilograms|That’s almost as much as water can hold at all.
+rekordy-13|Salt is still mined on a large scale in Wieliczka today.|Industrial mining ended in 1996. Now the miners look after the monument.
+rekordy-14|The hollowed-out mine would hold three Great Pyramids of Cheops.|About 7.5 million cubic metres were dug out. The pharaoh would be jealous.
+rekordy-15|Balls and boxing matches have been held in the underground Warszawa Chamber.|Luckily, usually on different dates.
+sol-na-swiecie-01|What do Poles offer guests as a welcome, along with bread?|Salt|Honey|Milk|Butter|Newlyweds get it too, so that life has some flavour.
+sol-na-swiecie-02|What did Lot’s wife turn into in the Bible?|A pillar of salt|A stone|An olive tree|A bird|She looked back, although the instructions were clear.
+sol-na-swiecie-03|Which word comes from the Latin name for salt?|Salad|Saloon|Salvage|Salmon|It meant “salted”, because the Romans salted their greens.
+sol-na-swiecie-04|Where is Salar de Uyuni, the largest salt flat in the world?|Bolivia|Chile|Mexico|Namibia|After rain it turns into the biggest mirror on Earth.
+sol-na-swiecie-05|Who led a march to the sea for salt in 1930?|Mahatma Gandhi|Nelson Mandela|Martin Luther King|Fidel Castro|He was protesting against the British monopoly. He picked up a handful of salt and shook an empire.
+sol-na-swiecie-06|What was the hated salt tax in old France called?|Gabelle|Sauvignon|Corvée|Dime royale|The Revolution abolished it, although it came back later.
+sol-na-swiecie-07|Which country does pink “Himalayan” salt come from?|Pakistan|Nepal|China|Tibet|Most of it is dug in the Khewra mine. Iron gives it its colour.
+sol-na-swiecie-08|Who made the golden salt cellar stolen from a Vienna museum in 2003?|Benvenuto Cellini|Gian Lorenzo Bernini|Donatello|Carl Fabergé|It turned up in 2006, buried in a forest in a lead box.
+sol-na-swiecie-09|What is the delicate salt gathered by hand from the water’s surface in France called?|=|It means “flower of salt”. The price is in full bloom as well.
+sol-na-swiecie-10|What does Indian black salt, kala namak, smell of?|Eggs|Roses|Vanilla|Campfire smoke|That’s thanks to sulphur compounds. Vegans use it to make “scrambled eggs” from tofu.
+sol-na-swiecie-11|Which Austrian city has salt in its name?|=|“Salz” is German for salt. The city grew rich trading in it.
+sol-na-swiecie-12|What do sumo wrestlers do before a bout?|Throw salt|Eat a spoonful of salt|Stand on a block of salt|Bathe in brine|Salt is meant to cleanse the ring of evil forces.
+sol-na-swiecie-13|Why is salt spread on roads in winter?|Because salt water freezes later|Because it’s hot itself|Because it sticks snow into hard balls|Because its smell drives ice away|In a very hard frost the trick stops working.
+sol-na-swiecie-14|Cooks use most of the world’s salt.|The chemical industry takes the most, for example to make chlorine and soda.
+sol-na-swiecie-15|In Poland, eating a barrel of salt with a friend means you’ve known each other a very long time.|At the recommended five grams a day it would take decades.
+barborka-01|When do Polish miners celebrate their holiday?|4 December|24 July|1 May|11 November|It’s Barbórka, Saint Barbara’s Day.
+barborka-02|What greeting do Polish miners use?|Szczęść Boże (God bless)|Ahoj (ahoy)|Czuwaj (be prepared)|Stopy wody pod kilem (fair winds)|Tourists hear it underground too, so it’s polite to answer.
+barborka-03|How do miners greet each other in Germany?|Glück auf|Guten Rutsch|Prost|Petri Heil|It wishes that the seam may open up and the miner may come back up.
+barborka-04|What is the most important part of a miner’s dress hat?|The plume|A straw brim|A little bell|A torch|The hat is called a czako. In the Wieliczka band they have red feathers.
+barborka-05|Which tools appear on the mining symbol?|Crossed hammers|Two picks and a lamp|A shovel and a bucket|An anvil and pincers|Strictly speaking they’re a hammer and a chisel on a handle.
+barborka-06|What was put in water on Saint Barbara’s Day so it would bloom at Christmas?|A cherry twig|An ear of rye|A tulip bulb|A fir twig|If it bloomed in time it meant good luck, and a wedding for unmarried girls.
+barborka-07|What is the Wieliczka custom called in which a figure covered in soot smears passers-by?|Siuda Baba|Śmigus-dyngus|Turoń|Herody|It takes place on Easter Monday, only in Wieliczka and nearby.
+barborka-08|Who plays Siuda Baba?|A bachelor|The oldest granny in town|The mayor|A bride-to-be|For years only unmarried men have joined the procession.
+barborka-09|Who was the priestess in the legend of Siuda Baba looking for?|Her successor|A lost ring|A runaway horse|A husband|She guarded a sacred fire, so she couldn’t even wash. Volunteers were scarce.
+barborka-10|What is the miners’ men-only feast with songs and two “tables” called?|The beer tavern (karczma piwna)|The hen night|The harvest festival|The sleigh ride|Women have their own party, the comber babski.
+barborka-11|When did the Wieliczka miners’ band start playing as a permanent group?|In 1830|Around 1500|In 1978|In 1945|At first they entertained tourists on their tour, so it may have been the first soundtrack to a mine.
+barborka-12|Which saint looked after the miners of Wieliczka before they turned to Kinga?|Clement|Valentine|Patrick|Andrew|He’s still the patron of the parish in Wieliczka.
+barborka-13|Saint Barbara also looks after sailors and gunners.|She takes on the jobs where something might explode or sink.
+barborka-14|Honorary mining ranks are usually awarded on Barbórka.|The uniform also comes with an honorary sword, not a pick.
+barborka-15|Superstition says spilling salt brings money.|It means a quarrel. A pinch thrown over the left shoulder is supposed to help.

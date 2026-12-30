@@ -1,0 +1,181 @@
+# id|question|answers in the order of the Polish base ("=" means the same as in Polish)|fun fact
+kinga-01|Según la leyenda, ¿qué arrojó santa Kinga al pozo de una mina húngara?|Su anillo de compromiso|Su corona|Un peine de oro|La llave del tesoro|El anillo no reapareció hasta llegar a Polonia.
+kinga-02|¿Dónde apareció el anillo de Kinga?|En el primer bloque de sal|En la barriga de un lucio|En un nido de urraca|En una hogaza de pan|Por eso las figuras de Kinga suelen llevar un trozo de sal.
+kinga-03|¿De qué país venía Kinga?|De Hungría|De Bohemia|De Baviera|De Dinamarca|Nació en Esztergom, la antigua capital de los reyes húngaros.
+kinga-04|¿De quién era hija santa Kinga?|Del rey Bela IV|Del rey Luis de Hungría|Del emperador Carlos IV|Del rey Wenceslao II|Entre sus hermanas estaban Margarita y Yolanda, que también llegaron a los altares.
+kinga-05|¿Quién fue el marido de Kinga?|Boleslao el Casto|Casimiro el Grande|Leszek el Negro|Ladislao el Breve|Los prometieron cuando Kinga tenía cinco años.
+kinga-06|¿Qué dote pidió Kinga a su padre para su nueva patria?|Sal|Caballos|Plata|Vino|El oro y las joyas le recordaban las lágrimas humanas.
+kinga-07|¿En qué región estaba la mina que Kinga recibe en la leyenda?|En Maramureș|En Dalmacia|En Moravia|En Estiria|Allí sigue habiendo grandes minas de sal, a ambos lados de la frontera entre Rumanía y Ucrania.
+kinga-08|¿A quién llevó Kinga a Polonia para buscar sal?|A mineros húngaros|A mercaderes venecianos|A monjes griegos|A prisioneros tártaros|Empezaron a cavar justo donde ella les indicó.
+kinga-09|¿En qué cámara unas figuras de sal representan el hallazgo del anillo?|En la cámara Janowice|En la cámara Warszawa|En la cámara Michałowice|En la cámara Staszic|Es una de las primeras paradas donde el guía puede lucirse contando historias.
+kinga-10|¿En qué convento ingresó Kinga al morir su marido?|En el de las clarisas de Stary Sącz|En el de las norbertinas de Zwierzyniec|En el de las benedictinas de Staniątki|En el de las carmelitas de Cracovia|Ella misma lo había fundado y luego se fue a vivir allí.
+kinga-11|¿Quién declaró santa a Kinga?|Juan Pablo II|Pío XII|Francisco|Benedicto XVI|Fue en Stary Sącz, el 16 de junio de 1999.
+kinga-12|¿Cuándo es la fiesta de santa Kinga, tan celebrada en la mina?|El 24 de julio|El 4 de diciembre|El 15 de agosto|El 19 de marzo|Es el aniversario de su muerte, en 1292.
+kinga-13|Kinga es la patrona de los mineros de la sal.|La capilla más bonita de la mina lleva su nombre.
+kinga-14|Según la leyenda, el primer bloque con el anillo lo partió el dragón de Wawel.|Lo partieron los mineros. El dragón tiene otra leyenda y otros problemas de estómago.
+kinga-15|Kinga y su marido hicieron voto de castidad.|De ahí el apodo de Boleslao: el Casto.
+skarbnik-01|¿Quién es Skarbnik, el Tesorero?|El buen espíritu de la mina|El taquillero|Un dragón subterráneo|El rey de los gnomos|Vigila los tesoros de sal y avisa a los mineros.
+skarbnik-02|¿Qué anuncia la aparición de Skarbnik en una galería?|Peligro|El final del turno|Un gran premio|Lluvia en la superficie|Un minero sensato no pedía explicaciones: salía.
+skarbnik-03|¿Qué aspecto tiene Skarbnik, según los mineros?|El de un anciano de larga barba gris|El de un joven caballero|El de un perro negro|El de una bola de fuego|Lleva una capa oscura con capucha y a menudo una lámpara.
+skarbnik-04|¿Desde cuándo tiene Skarbnik su propia cámara con figuras de sal?|Desde 1968|Desde 1492|Desde 1815|Desde 2015|Las figuras las tallaron los mineros. El inquilino llevaba siglos esperando dirección propia.
+skarbnik-05|¿Qué aparición de sal con vestido blanco vaga por las leyendas de Wieliczka?|Bieliczka|Balladyna|Goplana|Świtezianka|También la llaman la Dama Blanca. Tiene el pelo negro y la paciencia de una piedra.
+skarbnik-06|¿Qué creaba Bieliczka mientras esperaba a su amado minero?|Formas de sal y cristales|Pañuelos bordados|Cantos fúnebres|Juguetes de madera|Así explica la leyenda los adornos blancos de las paredes.
+skarbnik-07|¿Qué le pasó a Bieliczka cuando el minero la sacaba de la mina?|Se deshizo en sal|Se convirtió en paloma|Se fue volando en una escoba|Durmió cien años|Con cada paso pesaba más, y en la salida solo quedó sal.
+skarbnik-08|¿Cómo se llamaba el minero que quiso llevar a Bieliczka a la superficie?|Michałek|Janko|Waligóra|El zapatero Dratewka|El amor puede pesar. Este, literalmente.
+skarbnik-09|¿Qué seres diminutos trabajan con sus piquetas en la galería Kunegunda?|Gnomos|Elfos domésticos|Elfos|Trols|Las figuras de sal las talló a principios del siglo XX el minero Józef Markowski.
+skarbnik-10|¿Cómo se llaman los gnomos de Wieliczka en el libro de Beata Kołodziej?|Soliludki|Kopaczki|Bałwanki|Solniczki|Es el diario de un gnomo de un país llamado Solilandia.
+skarbnik-11|¿Por qué premia Skarbnik a los mineros en las leyendas?|Por ser honrados y buenos|Por correr deprisa|Por cantar más fuerte|Por tener la barba más larga|Al chico que repartió su sueldo le fue mejor que a nadie.
+skarbnik-12|En las leyendas, a Skarbnik no le gustan los silbidos, las palabrotas ni la codicia.|El protocolo subterráneo es breve, pero firme.
+skarbnik-13|Skarbnik es un puesto para el que la mina busca hoy candidatos.|La plaza lleva ocupada varios siglos.
+skarbnik-14|¿Adónde viajó en 2000 una figura de sal de Skarbnik para promocionar Polonia?|A la Expo de Hannover|A los Juegos de Sídney|Al Vaticano|A Disneyland París|En un viaje así, una figura de sal necesita sobre todo tiempo seco.
+skarbnik-15|En las leyendas, Skarbnik a veces también es padre.|En uno de los relatos, Bieliczka es su hija.
+poczatki-01|¿Qué había hace millones de años donde hoy está la mina?|Un mar|Un volcán|Un desierto helado|Una selva tropical|Se secó y dejó la sal.
+poczatki-02|¿Cuántos años tiene más o menos la sal de Wieliczka?|Unos 13,5 millones|Unos 13.500|Unos 200 millones|Unos 2000 millones|Los dinosaurios llevaban mucho tiempo extinguidos y los humanos aún no habían llegado.
+poczatki-03|¿En qué época geológica se formó el yacimiento de Wieliczka?|En el Mioceno|En el Jurásico|En el Pérmico|En el Cámbrico|Casi todos los demás yacimientos polacos, como el de Kłodawa, son mucho más antiguos: del Pérmico.
+poczatki-04|¿Cómo conseguían sal cerca de Wieliczka antes de que hubiera mina?|Hervían salmuera|La lamían de las rocas|La recogían de los árboles|La traían de Venecia|El agua se evaporaba y la sal se quedaba en el fondo de la vasija.
+poczatki-05|¿En qué época se empezó a hervir sal en la zona de Wieliczka?|En el Neolítico|En la Edad del Hierro|En tiempos de los romanos|En la Edad Media|Fue hace unos seis mil años.
+poczatki-06|¿En qué lugar junto a Wieliczka se hallaron las herramientas salineras más antiguas de Europa Central?|En Barycz|En Tyniec|En Biskupin|En Ojców|Vasijas de barro, canales y depósitos formaban toda una fábrica prehistórica.
+poczatki-07|¿Cómo se llamaba Wieliczka en latín en los documentos más antiguos?|Magnum Sal|Alba Longa|Terra Salis|Mare Nostrum|Significa «Gran Sal».
+poczatki-08|¿De qué palabras viene el nombre de Wieliczka?|Gran Sal|Gran Cuenta|Gran Lech|Muchos años de trabajo|Antes se decía «Wielka Sól», y con el tiempo solo «Wieliczka».
+poczatki-09|Según los historiadores, ¿cómo se descubrió la sal gema en Wieliczka?|Al cavar un pozo|Gracias a un viejo mapa del tesoro|Al construir un castillo|Al arar un campo|Los manantiales salados se agotaban, así que se cavó cada vez más hondo hasta que la pala dio con sal.
+poczatki-10|¿En qué lugar de Polonia se descubrió sal gema antes que en Wieliczka?|En Bochnia|En Kłodawa|En Inowrocław|En Ciechocinek|Fue en 1248. Wieliczka llegó unas décadas después.
+poczatki-11|¿Por qué se dejó de hervir sal en Wieliczka en 1724?|Se acabó la leña|Se secaron los manantiales|Lo prohibió el papa|Se quemó la salina|Los bosques de alrededor habían ardido, sencillamente, bajo las calderas.
+poczatki-12|¿Cómo se llama el recipiente en el que se hervía la sal?|Paila|Cuba|Retorta|Alambique|Las pailas de metal sustituyeron a las vasijas de barro en el siglo XI.
+poczatki-13|La sal más antigua de Wieliczka es en realidad un mar seco.|Quien lame la pared se bebe un mar de hace millones de años. En seco.
+poczatki-14|En el yacimiento de Wieliczka la sal está en capas lisas y horizontales, como una tarta.|El empuje de los Cárpatos la plegó y la rompió en bloques.
+poczatki-15|¿Cómo se llama uno de los tipos de sal de Wieliczka?|Sal spiza|Sal de mármol|Sal zafiro|Sal perla|También están la sal verde y la sal de pozo. Cada una tiene su nombre y su carácter.
+krolewska-kasa-01|¿Qué parte de los ingresos reales venía de la sal en tiempos de Casimiro el Grande?|Cerca de un tercio|Cerca de una centésima parte|Casi todo|Cerca de una vigésima parte|La sal pagaba castillos, ejército y universidad.
+krolewska-kasa-02|¿Qué rey otorgó en 1368 el estatuto de las salinas de Cracovia?|Casimiro el Grande|Vladislao Jagellón|Segismundo el Viejo|Boleslao el Bravo|El documento fijó las normas de trabajo, gestión y venta de la sal.
+krolewska-kasa-03|¿Cómo se llamaba antiguamente en polaco una mina o empresa de sal?|Żupa|Huta|Manufaktura|Folwark|El museo de la mina aún se llama Museo de las Salinas de Cracovia, en polaco Muzeum Żup.
+krolewska-kasa-04|¿Quién dirigía la salina en nombre del rey?|El żupnik|El hetman|El copero|El burgrave|Tenía poder, un castillo y muchísimos barriles que contar.
+krolewska-kasa-05|¿Qué universidad se mantuvo en parte gracias a la sal?|La Academia de Cracovia|La Universidad de Padua|La Academia de Zamość|La Universidad de Viena|Los estudiantes le deben mucho al salero.
+krolewska-kasa-06|¿Qué fundó Casimiro el Grande en 1363 para los mineros de Wieliczka?|Un hospital|Un teatro|Unos baños de vapor|Una cervecería|La mina le proporcionaba pacientes sin necesidad de publicidad.
+krolewska-kasa-07|¿Cuándo obtuvo Wieliczka los derechos de ciudad?|En 1290|En 1025|En 1410|En 1569|Se los concedió el duque Przemysł II, que más tarde fue rey.
+krolewska-kasa-08|¿Cómo se llama el pozo más antiguo que se conserva, de tiempos de Casimiro el Grande?|Regis|Daniłowicz|Kościuszko|Górsko|En latín significa «del rey». Hoy empieza aquí la Ruta Minera.
+krolewska-kasa-09|¿De quién toma su nombre el pozo donde empieza la Ruta Turística?|Del administrador Daniłowicz|Del rey Segismundo|Del pintor Matejko|Del general Kościuszko|Mikołaj Daniłowicz dirigió la mina en el siglo XVII.
+krolewska-kasa-10|¿Quién dibujó los primeros mapas de la mina de Wieliczka?|Martin German|Nicolás Copérnico|Veit Stoss|Johannes Hevelius|Era sueco, y los mapas se publicaron en Gdansk. Al rey le encantaron.
+krolewska-kasa-11|¿A manos de quién pasó la mina tras el primer reparto de Polonia?|De Austria|De Prusia|De Rusia|De Suecia|La administración imperial duró casi 150 años desde 1772.
+krolewska-kasa-12|¿Qué edificio de Wieliczka alberga hoy un museo con una colección de saleros?|El castillo de las Salinas|El ayuntamiento|La antigua sinagoga|La estación de tren|Durante siglos la mina se dirigió desde aquí.
+krolewska-kasa-13|En la antigua Polonia a la sal se la llamaba a veces oro blanco.|Sin ella no habría habido carne, arenque ni col en invierno.
+krolewska-kasa-14|La mina de Wieliczka perteneció desde el principio al monasterio de Tyniec.|Los benedictinos tenían su parte de la sal local, pero la mina era una empresa del rey.
+krolewska-kasa-15|¿Qué regaló Seweryn Boner a los mineros en 1534?|Un cuerno|Una espada|Una campana|Un pico de oro|El Cuerno de la Hermandad de los Picadores es uno de los grandes tesoros del museo.
+praca-01|¿Qué animales trabajaron en la mina durante cientos de años?|Caballos|Bueyes|Burros|Perros de tiro|En la década de 1870 había unos quinientos bajo tierra.
+praca-02|¿Cómo se llamaba la última yegua que trabajó en la mina?|Baśka|Siwa|Kasztanka|Gwiazda|Salió a la superficie en 2002, tras trece años bajo tierra.
+praca-03|¿Cómo se llama la máquina que movían los caballos dando vueltas?|Malacate|Molino de mano|Cabrestante de barco|Molino de viento|En polaco, matarse a trabajar todavía es «trabajar como en el malacate».
+praca-04|¿Qué es un «bałwan» en la jerga minera polaca?|Un enorme bloque de sal|Un minero vago|Una lámpara de petróleo rota|Un puntal de madera|La palabra también significa muñeco de nieve. Este pesaba hasta dos toneladas y no tenía zanahoria.
+praca-05|¿Por qué se daba a los bloques de sal forma de cilindro?|Para poder hacerlos rodar|Para que supieran mejor|Para que flotaran|Para que combinaran con las columnas del rey|La forma también delataba si alguien había arrancado un trozo por el camino.
+praca-06|¿A qué se dedicaba el walacz?|A hacer rodar bloques de sal|A tocar la campana|A despertar a los mineros|A derribar paredes viejas|Empujaba los bloques con un palo de carpe sobre guías de madera.
+praca-07|¿Quién era el trybarz?|El cuidador y guía de los caballos|Un vendedor de sal|Un cocinero|Un escribano|Trabajaba con los caballos del malacate. Alguien tenía que vigilar que el círculo siguiera siendo un círculo.
+praca-08|¿Cómo se llamaba el carro que en la mina nunca ladraba?|Perro húngaro|Gato sajón|Zorro polaco|Lobo checo|Así llamaban a una pequeña vagoneta de cuatro ruedas.
+praca-09|¿Cómo llaman los mineros polacos al ascensor del pozo?|Szola|Drezyna|Gondola|Kubeł|Antes se bajaba con una cuerda, agarrados al asiento y a la esperanza.
+praca-10|¿Cómo se llama la sala donde la ropa de los mineros cuelga del techo con cadenas?|Vestuario de cadenas|Socavón|Lampistería|Entibado|El mejor armario del mundo: seco, aireado y sin nadie que hurgue en los bolsillos.
+praca-11|¿Con qué se alumbraban los mineros en el siglo XVII?|Con candiles de sebo|Con luciérnagas en un tarro|Con lámparas de carburo|Con antorchas de brea|El carburo no llegó hasta alrededor de 1900.
+praca-12|¿Cómo se llaman las pilas de troncos que sostienen el techo?|Llaves de madera|Telares|Cerrojos|Atriles|La madera apenas se pudre en la sal: solo se endurece.
+praca-13|¿Qué tipo de malacate sacaba sal de mayor profundidad?|El húngaro|El polaco|El sajón|El sueco|Podía con más de dos toneladas y con más de trescientos metros de profundidad.
+praca-14|La antigua mina de Wieliczka era una cárcel a la que enviaban condenados.|Los mineros eran personas libres y cobraban por su trabajo.
+praca-15|En Wieliczka trabajó la primera cirujana conocida de Polonia.|Magdalena Bendzisławska obtuvo un privilegio real en 1697 y atendía a los mineros.
+zywioly-01|¿Qué gas era el más peligroso en la mina porque explotaba?|El metano|El oxígeno|El nitrógeno|El helio|Se acumulaba bajo el techo y esperaba el candil de alguien.
+zywioly-02|¿Quiénes eran en la mina los «penitentes»?|Mineros que quemaban el gas|Presos condenados|Monjes descalzos|Turistas sin entrada|Los llamaban así porque se arrastraban por el suelo como pecadores arrepentidos.
+zywioly-03|¿Por qué los penitentes llevaban ropa mojada?|Para no prenderse fuego|Para pesar menos|Para resbalar mejor|Porque no se había secado a tiempo|También llevaban largas pértigas con fuego en la punta y nervios de acero.
+zywioly-04|¿Cómo se llama la cámara donde unas figuras de sal muestran el trabajo de los penitentes?|Spalone (Quemada)|Gorące (Caliente)|Popielisko (Cenizas)|Smolarnia (Horno de brea)|Las figuras llevan medio siglo de servicio y ninguna ha sudado.
+zywioly-05|¿Quién pintó el incendio de la mina de 1510 y a los valientes que bajaron a apagarlo?|Jan Matejko|Józef Chełmoński|Jacek Malczewski|Wojciech Gerson|Al rescate fueron, entre otros, el administrador Andrzej Kościelecki y el maestro minero Seweryn Bethman.
+zywioly-06|¿Por qué podía arder tanto en una mina de sal?|Porque está llena de madera|Porque la sal es inflamable|Porque también se extraía carbón|Porque se guardaba pólvora|Escaleras, puntales, malacates: bajo tierra había un bosque entero.
+zywioly-07|¿Qué es más peligroso que el fuego para una mina de sal?|El agua dulce|Las heladas|Los ratones|El ruido|El agua disuelve la sal, es decir, las paredes, el techo y el suelo.
+zywioly-08|¿En qué año irrumpió el agua en la galería Mina y amenazó toda la mina?|En 1992|En 1945|En 1978|En 2010|En la superficie se hundieron las vías del tren y terrenos junto al monasterio.
+zywioly-09|¿Por qué entró la mina en 1989 en la lista de la UNESCO de patrimonio en peligro?|La humedad dañaba las tallas|Se planeaba construir un metro|Habían robado el altar|Se había hundido el pozo principal|Se instalaron deshumidificadores y en 1998 salió de la lista.
+zywioly-10|¿Qué le pasó a la figura de sal de un rey en la capilla más antigua de la mina?|Se disolvió casi por completo|Una vela le prendió fuego|La robaron los suecos|Se la comieron los caballos|Tras los rasgos borrosos dicen que está Augusto II el Fuerte.
+zywioly-11|¿Cómo sacaban antes los mineros el agua de la mina?|En sacos de cuero y cubos|Por una tubería hasta el Vístula|Con pajitas|La congelaban y sacaban el hielo|Ayudaban los malacates y las bombas, porque el agua nunca se tomaba un día libre.
+zywioly-12|¿Qué querían instalar los nazis en las cámaras de Wieliczka en 1944?|Una fábrica de piezas de avión|Un depósito de cuadros|Un hospital de campaña|Un laboratorio químico|Prisioneros judíos debían hacer allí trabajos forzados. La producción no arrancó porque se acercaba el frente.
+zywioly-13|La sal de cocina arde sola con una llama brillante.|Como mucho puede teñir la llama de amarillo, y es mérito del sodio.
+zywioly-14|La cámara Spalone (Quemada) debe su nombre a un incendio.|En 1740 las llamas devoraron todos sus soportes de madera.
+zywioly-15|La salmuera de la mina se sigue bombeando hoy y se convierte en sal.|No se puede dejar una mina a solas con el agua, así que de paso se produce sal evaporada.
+kaplica-01|¿De qué es el suelo de la capilla de Santa Kinga?|De sal|De mármol|De roble|De granito|Parecen losas de piedra, pero es una sola roca tallada.
+kaplica-02|¿A qué profundidad está la capilla de Santa Kinga?|A 101 metros|A 14 metros|A 327 metros|A 500 metros|Desde aquí las oraciones tienen el cielo un poco más lejos que en otras iglesias.
+kaplica-03|¿Quién empezó a construir la capilla de Santa Kinga?|El minero Józef Markowski|Veit Stoss|Stanisław Wyspiański|Bartolomeo Berrecci|Después trabajaron su hermano Tomasz y Antoni Wyrodek. Ninguno era escultor de academia.
+kaplica-04|¿En qué siglo se empezó a crear la capilla de Santa Kinga?|En el XIX|En el XIV|En el XVI|En el XXI|Las obras comenzaron en 1896 y duraron décadas.
+kaplica-05|¿De quién es el famoso cuadro recreado en sal en la pared de la capilla?|De Leonardo da Vinci|De Miguel Ángel|De Rembrandt|De Vermeer|«La última cena» la talló Antoni Wyrodek.
+kaplica-06|¿De qué son los adornos de las lámparas de la capilla de Santa Kinga?|De cristales de sal|De ámbar|De hielo|De cristal de Murano|Primero hubo que purificar la sal para que brillara como el vidrio.
+kaplica-07|¿Cuántos cristalitos tiene más o menos la lámpara más grande de la capilla?|Dos mil quinientos|Cien|Medio millón|Cuarenta|Nadie sensato propone lavarlos con agua.
+kaplica-08|¿De quién es la estatua de sal de 1999 que hay en la capilla de Santa Kinga?|De Juan Pablo II|De Józef Piłsudski|De Fryderyk Chopin|De Casimiro el Grande|Dicen que es la única estatua de sal de este papa en el mundo.
+kaplica-09|¿Cómo se llama la capilla más antigua que se conserva, de finales del siglo XVII?|De San Antonio|De San Florián|De Santa Bárbara|De San Cristóbal|Con los siglos, la humedad ha redondeado sus figuras como caramelos.
+kaplica-10|¿Qué famosa celebración hay en la capilla de Santa Kinga en Nochebuena?|La misa del gallo|La misa de Resurrección|El rezo de Cuaresma|La misa Rorate|La acústica es tan buena que también hay conciertos.
+kaplica-11|¿Por qué llaman «errante» a la capilla de la Santa Cruz?|Su altar se trasladaba|La pusieron sobre ruedas|Se va deslizando poco a poco|La construyeron peregrinos|El minero no tenía tiempo de ir lejos, así que la capilla iba a él.
+kaplica-12|¿Qué altura máxima tiene la capilla de Santa Kinga?|Unos 12 metros|Unos 4 metros|Unos 36 metros|Unos 60 metros|Además mide 54 metros de largo, más que muchas iglesias de arriba.
+kaplica-13|En la capilla de Santa Kinga se puede celebrar una boda.|El rímel corrido por las lágrimas resulta entonces doblemente salado.
+kaplica-14|Karol Wojtyła visitó la mina también siendo papa.|Estuvo aquí de joven y como clérigo, pero no después de ser elegido papa.
+kaplica-15|Las mayores tallas de la capilla de Santa Kinga las hicieron mineros, no maestros traídos del extranjero.|Tallaban después del trabajo, en el material que mejor conocían.
+krysztaly-01|¿Qué forma tienen los cristales de sal?|De cubo|De esfera|De estrella|De aguja larga|Coge una lupa y mira en el salero: todo cajitas.
+krysztaly-02|¿Cómo se llama el mineral del que está hecha la sal gema?|Halita|Cuarzo|Calcita|Yeso|El nombre viene de la palabra griega que significa sal.
+krysztaly-03|¿Cuál es la fórmula química de la sal de cocina?|=|El sodio y el cloro son peligrosos por separado. Juntos acaban en la sopa.
+krysztaly-04|¿Cómo se llaman las grutas de la mina cerradas a los turistas porque crecen en ellas enormes cristales?|Grutas de Cristal|Grutas de Nieve|Grutas de Esmeralda|Grutas de Musgo|Son una reserva natural. El aliento de una excursión podría dañarlas.
+krysztaly-05|¿En qué siglo se encontró la primera Gruta de Cristal?|En el XIX|En el XIII|En el XVII|En el XXI|Al principio la desmontaban para hacer recuerdos, y solo después llegó la cordura.
+krysztaly-06|¿Cómo se llaman las finas hebras de sal que salen en las paredes?|Cabellos de santa Kinga|Barba de Skarbnik|Bigotes del żupnik|Pestañas de Bieliczka|Se deshacen al tocarlas, así que se admiran con los ojos.
+krysztaly-07|¿Qué «verdura» crece en las paredes de Wieliczka?|La coliflor|La zanahoria|La calabaza|El espárrago|Así llaman los mineros a las formas abultadas de sal. También hay macarrones y arbolitos de Navidad.
+krysztaly-08|¿Por qué las paredes de sal de la mina son gris oscuro y no blancas?|La sal tiene impurezas|Las mancharon las lámparas|Las pintaron|Reflejan el color de la ropa|No son muchas, pero bastan para que parezca granito.
+krysztaly-09|¿Qué se trata en el balneario subterráneo?|Enfermedades respiratorias|La miopía|Las fracturas|El miedo a las alturas|Las personas con asma y alergias respiran allí un aire casi sin polen.
+krysztaly-10|¿Cómo se llama el tratamiento bajo tierra que se inventó en Wieliczka?|Subterraneoterapia|Crioterapia|Balneoacústica|Geomancia|El primer sanatorio abrió en 1964. Solo pronunciarlo ya es un ejercicio de respiración.
+krysztaly-11|¿Qué médico recetaba baños salados en Wieliczka ya en el siglo XIX?|Feliks Boczkowski|Tytus Chałubiński|Ludwik Zamenhof|Henryk Jordan|Notó que los mineros enfermaban menos de los pulmones. Hoy tiene su propia cámara en la mina.
+krysztaly-12|¿Qué temperatura hay todo el año en la Ruta Turística?|Unos 15 grados|Unos 0 grados|Unos 28 grados|La misma que en la superficie|El jersey viene bien incluso en julio.
+krysztaly-13|¿Qué es una torre de graduación?|Una construcción por la que gotea salmuera|Un cuarto para secar lámparas|Un puente de madera sobre un lago|Un gimnasio para mineros|La de Wieliczka está en la superficie desde finales de 2014, y a su lado el aire huele a mar.
+krysztaly-14|Los cristales de sal se disuelven en agua.|Por eso el agua no es bienvenida en la mina.
+krysztaly-15|Los turistas pueden arrancar legalmente cristales de las paredes como recuerdo.|La sal de recuerdo se vende en la tienda. Es más sano para el techo.
+goscie-01|¿Qué astrónomo fue, según la tradición, uno de los primeros visitantes de la mina?|Nicolás Copérnico|Johannes Hevelius|Galileo Galilei|Johannes Kepler|Habría venido hacia 1493, como estudiante de Cracovia.
+goscie-02|¿De qué es la gran estatua de Copérnico de la mina?|De sal|De bronce|De madera de tilo|De hormigón|Se hizo para el quinto centenario del astrónomo, en 1973.
+goscie-03|¿Qué poeta alemán visitó Wieliczka en 1790?|Johann Wolfgang Goethe|Heinrich Heine|Friedrich Schiller|Rainer Maria Rilke|Vino con el duque de Weimar, por eso su estatua está en la cámara Weimar.
+goscie-04|¿Qué compositor visitó la mina en julio de 1829?|Fryderyk Chopin|Franz Liszt|Stanisław Moniuszko|Ludwig van Beethoven|Tenía 19 años y acababa de terminar los estudios.
+goscie-05|¿Qué mariscal tiene en la mina una cámara con dos lagos y un túnel?|Józef Piłsudski|Edward Rydz-Śmigły|Ferdinand Foch|Józef Poniatowski|Antes los turistas la cruzaban en barca.
+goscie-06|¿Qué santo, patrón de los que se ahogan, vigila los lagos de la cámara Piłsudski?|Juan Nepomuceno|Florián|Martín de Tours|Gil|El patrón de las inundaciones y los puentes le va a un lago como anillo al dedo.
+goscie-07|Según cuentan, ¿por quién se hizo pasar el archiduque Francisco Carlos en la mina?|Por un simple minero|Por un guía|Por un caballo|Por Skarbnik|Él mismo llenó un barril de sal, y el barril se guardó de recuerdo.
+goscie-08|¿Qué diversión se preparaba en el siglo XIX para los invitados importantes?|Fuegos artificiales bajo tierra|Corridas de toros|Un número con leones|Carreras de globos|También había orquesta, paseos en barca y un descenso en cuerda llamado la carrera del diablo.
+goscie-09|¿En qué recorrían la mina los visitantes desde 1868?|En un tren tirado por caballos|En bicicleta|En tranvía eléctrico|En literas|Hasta tenía su propia estación subterránea, con el nombre de Gołuchowski.
+goscie-10|¿Qué escritor describió el laberinto de «Faraón» tras visitar Wieliczka?|Bolesław Prus|Henryk Sienkiewicz|Stefan Żeromski|Władysław Reymont|Estuvo aquí en 1878. Egipto se le ocurrió en el sur de Polonia.
+goscie-11|¿Qué película de Juliusz Machulski se rodó en parte en la mina de Wieliczka?|«Sexmisión»|«Vabank»|«Kiler»|«Vinci»|El mundo subterráneo del futuro estaba a cien metros bajo la Pequeña Polonia.
+goscie-12|Los gemelos de las películas de Harry Potter visitaron la mina con un programa de viajes.|James y Oliver Phelps hicieron de Fred y George. Esta vez no explotó nada.
+goscie-13|Chopin dio un concierto en la mina con un piano de sal.|Fue un simple turista. Eso sí, hoy su música acompaña los espectáculos de luz.
+goscie-14|¿Desde cuándo existen los libros en los que firmaban los visitantes de la mina?|Desde 1774|Desde 1290|Desde 1945|Desde 1601|Son de las «páginas de opiniones» más antiguas del turismo. Nadie ponía estrellas.
+goscie-15|¿Qué estrella del tenis figura en la lista de visitantes de la mina?|Venus Williams|Martina Hingis|Monica Seles|Steffi Graf|También George Bush padre, Jim Carrey y Danny DeVito.
+rekordy-01|¿Cuántos kilómetros de galerías tiene en total la mina?|Unos 245|Unos 25|Unos 60|Unos 2000|Es más o menos la distancia en línea recta de Cracovia a Varsovia.
+rekordy-02|¿Qué parte de la mina ven los turistas?|Un 2 por ciento|La mitad|Casi toda|Un 20 por ciento|El resto queda para los mineros, Skarbnik y la imaginación.
+rekordy-03|¿Cuántos metros tiene la mina en su punto más profundo?|327|64|135|1200|La torre Eiffel es solo unos metros más alta.
+rekordy-04|¿Cuántos niveles tiene la mina?|Nueve|Tres|Cinco|Veinte|Los turistas bajan como mucho al tercero.
+rekordy-05|¿Cuántos escalones hay más o menos en la Ruta Turística?|Ochocientos|Cien|Tres mil|Treinta|Casi la mitad espera al principio. Por suerte, son de bajada.
+rekordy-06|¿Cómo vuelven los turistas a la superficie tras la visita?|En el ascensor minero|Por las escaleras|En una cinta transportadora|En teleférico|Va rápido, apretado y a oscuras, como manda la tradición.
+rekordy-07|¿En qué lista entró la mina en 1978 junto con el casco antiguo de Cracovia?|Patrimonio de la UNESCO|Las siete nuevas maravillas de Polonia|Los récords Guinness|Las cuevas más profundas|Estuvo entre los doce primeros lugares del mundo entero.
+rekordy-08|¿Sobre qué navegó Mateusz Kusznierewicz en el lago subterráneo en 2004?|Una tabla de windsurf|Un velero|Una moto de agua|Un kayak de sal|El viento lo ponían unos ventiladores enormes.
+rekordy-09|¿Qué aparato volador se elevó en la cámara Staszic?|Un globo|Un helicóptero|Un planeador|Un dirigible con orquesta|El piloto Mirosław Rękas subió algo más de dos metros. Bastó para el récord.
+rekordy-10|¿A qué se atrevió alguien en la cámara Staszic por primera vez bajo tierra?|A hacer puenting|A saltar en paracaídas|A subir en moto por la pared|A bucear en espuma|La cámara mide unos 36 metros de alto, así que la cuerda tenía que ser corta.
+rekordy-11|¿Por qué un buzo necesita más lastre en un lago salado?|Porque el agua salada lo empuja hacia arriba|Porque hay una fuerte corriente|Porque el agua está caliente|Porque bajo tierra no hay gravedad|En el lago de la cámara Barącz hicieron falta más de treinta kilos.
+rekordy-12|¿Cuánta sal hay disuelta en un litro de agua del lago de la cámara Barącz?|Unos 320 gramos|Unos 35 gramos|Unos 3 gramos|Unos 2 kilos|Es casi toda la que el agua puede admitir.
+rekordy-13|En Wieliczka se sigue extrayendo sal a gran escala.|La extracción industrial terminó en 1996. Ahora los mineros cuidan del monumento.
+rekordy-14|En los huecos de la mina cabrían tres pirámides de Keops.|Se excavaron unos 7,5 millones de metros cúbicos. El faraón se moriría de envidia.
+rekordy-15|En la cámara subterránea Warszawa se han celebrado bailes y combates de boxeo.|Por suerte, casi siempre en fechas distintas.
+sol-na-swiecie-01|¿Qué se ofrece en Polonia a los invitados como bienvenida, además de pan?|Sal|Miel|Leche|Mantequilla|También la reciben los recién casados, para que la vida tenga sabor.
+sol-na-swiecie-02|¿En qué se convirtió la mujer de Lot, según la Biblia?|En una estatua de sal|En una piedra|En un olivo|En un pájaro|Miró hacia atrás, y eso que las instrucciones eran claras.
+sol-na-swiecie-03|¿Qué palabra viene del nombre latino de la sal?|Salario|Salón|Saldo|Salto|También «ensalada», porque los romanos salaban las verduras.
+sol-na-swiecie-04|¿Dónde está el Salar de Uyuni, el mayor desierto de sal del mundo?|En Bolivia|En Chile|En México|En Namibia|Después de la lluvia se convierte en el mayor espejo de la Tierra.
+sol-na-swiecie-05|¿Quién encabezó en 1930 una marcha hasta el mar en busca de sal?|Mahatma Gandhi|Nelson Mandela|Martin Luther King|Fidel Castro|Protestaba contra el monopolio británico. Recogió un puñado de sal y sacudió un imperio.
+sol-na-swiecie-06|¿Cómo se llamaba el odiado impuesto de la sal en la antigua Francia?|Gabelle|Sauvignon|Corvée|Dime royale|La Revolución lo suprimió, aunque después volvió.
+sol-na-swiecie-07|¿De qué país procede la sal rosa llamada del Himalaya?|De Pakistán|De Nepal|De China|Del Tíbet|Se extrae sobre todo en la mina de Khewra. El color se lo da el hierro.
+sol-na-swiecie-08|¿Quién hizo el salero de oro robado en 2003 de un museo de Viena?|Benvenuto Cellini|Gian Lorenzo Bernini|Donatello|Carl Fabergé|Apareció en 2006, enterrado en un bosque dentro de una caja de plomo.
+sol-na-swiecie-09|¿Cómo se llama la sal delicada que en Francia se recoge a mano de la superficie del agua?|=|Significa «flor de sal». El precio también florece.
+sol-na-swiecie-10|¿A qué huele la sal negra india, kala namak?|A huevo|A rosas|A vainilla|A humo de hoguera|Es por los compuestos de azufre. Los veganos la usan para hacer «huevos revueltos» de tofu.
+sol-na-swiecie-11|¿Qué ciudad austriaca lleva la sal en el nombre?|=|«Salz» significa sal en alemán. La ciudad se enriqueció con su comercio.
+sol-na-swiecie-12|¿Qué hacen los luchadores de sumo antes del combate?|Esparcen sal|Se comen una cucharada de sal|Se suben a un bloque de sal|Se bañan en salmuera|La sal debe limpiar el ring de malas fuerzas.
+sol-na-swiecie-13|¿Por qué se echa sal en las carreteras en invierno?|Porque el agua salada tarda más en helarse|Porque la sal está caliente|Porque pega la nieve en bolas duras|Porque su olor espanta el hielo|Con heladas muy fuertes el truco deja de funcionar.
+sol-na-swiecie-14|La mayor parte de la sal del mundo la gastan los cocineros.|La que más usa es la industria química, por ejemplo para fabricar cloro y sosa.
+sol-na-swiecie-15|En Polonia, comerse un barril de sal con un amigo significa conocerse desde hace muchísimo.|Con los cinco gramos diarios recomendados se tardarían décadas.
+barborka-01|¿Cuándo celebran su fiesta los mineros polacos?|El 4 de diciembre|El 24 de julio|El 1 de mayo|El 11 de noviembre|Es la Barbórka, el día de santa Bárbara.
+barborka-02|¿Con qué saludo se saludan los mineros polacos?|Szczęść Boże (Dios te ayude)|Ahoj (a la marinera)|Czuwaj (a lo scout)|Stopy wody pod kilem (buen viento)|Bajo tierra también lo oyen los turistas, así que conviene responder.
+barborka-03|¿Cómo se saludan los mineros en Alemania?|Glück auf|Guten Rutsch|Prost|Petri Heil|Es el deseo de que se abra el filón y el minero vuelva arriba.
+barborka-04|¿Qué es lo más importante del gorro de gala de un minero?|El penacho|La visera de paja|La campanilla|La linterna|El gorro se llama chacó. En la banda de Wieliczka llevan plumas rojas.
+barborka-05|¿Qué herramientas aparecen en el símbolo de la minería?|Dos martillos cruzados|Dos picos y una lámpara|Una pala y un cubo|Un yunque y unas tenazas|En rigor son un martillo y un puntero con mango.
+barborka-06|¿Qué se ponía en agua el día de santa Bárbara para que floreciera en Navidad?|Una ramita de cerezo|Una espiga de centeno|Un bulbo de tulipán|Una ramita de abeto|Si florecía a tiempo, traía suerte, y a las solteras, boda.
+barborka-07|¿Cómo se llama la costumbre de Wieliczka en la que un personaje cubierto de hollín tizna a la gente?|Siuda Baba|Śmigus-dyngus|Turoń|Herody|Es el Lunes de Pascua, solo en Wieliczka y alrededores.
+barborka-08|¿Quién hace de Siuda Baba?|Un soltero|La abuela más anciana del pueblo|El alcalde|Una muchacha casadera|Desde hace años solo salen en la comitiva hombres solteros.
+barborka-09|¿A quién buscaba la sacerdotisa de la leyenda de Siuda Baba?|A su sucesora|Un anillo perdido|Un caballo fugado|Un marido|Vigilaba un fuego sagrado, así que ni siquiera podía lavarse. Faltaban voluntarias.
+barborka-10|¿Cómo se llama la fiesta de los mineros, solo para hombres, con canciones y dos «mesas»?|La taberna de la cerveza (karczma piwna)|La despedida de soltera|La fiesta de la cosecha|El paseo en trineo|Las mujeres tienen su propia fiesta, el comber babski.
+barborka-11|¿Desde cuándo toca como grupo estable la banda minera de Wieliczka?|Desde 1830|Desde 1500, más o menos|Desde 1978|Desde 1945|Primero amenizaba las visitas de los turistas, quizá la primera banda sonora de una mina.
+barborka-12|¿Qué santo protegía a los mineros de Wieliczka antes de que veneraran a Kinga?|Clemente|Valentín|Patricio|Andrés|Sigue siendo el patrón de la parroquia de Wieliczka.
+barborka-13|Santa Bárbara protege también a marineros y artilleros.|Se queda con los oficios en los que algo puede explotar o hundirse.
+barborka-14|Los grados honoríficos de minero suelen entregarse en la Barbórka.|Con el uniforme va también una espada de honor, no un pico.
+barborka-15|Según la superstición, derramar sal trae dinero.|Trae una pelea. Dicen que ayuda echar una pizca por encima del hombro izquierdo.

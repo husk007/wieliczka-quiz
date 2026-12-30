@@ -1,0 +1,71 @@
+name: Testy
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        broker: [lokalny, zawodny, publiczny]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: Dostępność publicznych brokerów
+        if: matrix.broker == 'publiczny'
+        run: node tests/brokers.js
+      - name: Cała gra, mistrz i 3 graczy
+        run: npm run e2e
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Cała gra, w której mistrz też gra
+        if: ${{ !cancelled() }}
+        run: npm run e2e:gram
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Sprawdź się i ranking
+        if: ${{ !cancelled() && matrix.broker != 'publiczny' }}
+        run: npm run e2e:sprawdz
+        env:
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Zamykanie gry
+        if: ${{ !cancelled() }}
+        run: npm run e2e:koniec
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Pauza i powrót do gry
+        if: ${{ !cancelled() }}
+        run: npm run e2e:powrot
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Czytanie na głos
+        if: ${{ !cancelled() }}
+        run: npm run e2e:glos
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Jedna gra w sześciu językach
+        if: ${{ !cancelled() }}
+        run: npm run e2e:jezyki
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Solna Czytelnia
+        if: ${{ !cancelled() }}
+        run: npm run e2e:czytelnia
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}

@@ -1,0 +1,181 @@
+# id|question|answers in the order of the Polish base ("=" means the same as in Polish)|fun fact
+kinga-01|Was warf die heilige Kinga der Legende nach in den Schacht eines ungarischen Bergwerks?|Ihren Verlobungsring|Ihre Krone|Einen goldenen Kamm|Den Schlüssel zur Schatzkammer|Der Ring sollte erst in Polen wieder auftauchen.
+kinga-02|Worin fand man Kingas Ring?|Im ersten Salzblock|Im Bauch eines Hechts|In einem Elsternnest|In einem Laib Brot|Deshalb sieht man bei Kinga-Figuren so oft einen Salzbrocken.
+kinga-03|Aus welchem Land kam Kinga?|Aus Ungarn|Aus Böhmen|Aus Bayern|Aus Dänemark|Sie wurde in Esztergom geboren, der alten Hauptstadt der ungarischen Könige.
+kinga-04|Wessen Tochter war die heilige Kinga?|Die von König Béla IV.|Die von König Ludwig von Ungarn|Die von Kaiser Karl IV.|Die von König Wenzel II.|Zu ihren Schwestern gehörten Margareta und Jolenta, die ebenfalls zu den Altären erhoben wurden.
+kinga-05|Wer war Kingas Ehemann?|Bolesław der Schamhafte|Kasimir der Große|Leszek der Schwarze|Władysław Ellenlang|Verlobt wurden sie, als Kinga fünf Jahre alt war.
+kinga-06|Welche Mitgift erbat Kinga von ihrem Vater für die neue Heimat?|Salz|Pferde|Silber|Wein|Gold und Juwelen erinnerten sie an menschliche Tränen.
+kinga-07|In welcher Gegend lag das Bergwerk, das Kinga in der Legende bekommt?|In der Maramuresch|In Dalmatien|In Mähren|In der Steiermark|Bis heute gibt es dort große Salzbergwerke, auf beiden Seiten der rumänisch-ukrainischen Grenze.
+kinga-08|Wen nahm Kinga mit nach Polen, um Salz zu suchen?|Ungarische Bergleute|Venezianische Kaufleute|Griechische Mönche|Tatarische Gefangene|Sie begannen an der Stelle zu graben, die Kinga ihnen zeigte.
+kinga-09|In welcher Kammer spielen Salzfiguren den Fund des Rings nach?|In der Kammer Janowice|In der Kammer Warszawa|In der Kammer Michałowice|In der Staszic-Kammer|Es ist eine der ersten Stationen, an denen der Führer richtig erzählen darf.
+kinga-10|In welches Kloster ging Kinga nach dem Tod ihres Mannes?|Zu den Klarissen in Stary Sącz|Zu den Prämonstratenserinnen in Zwierzyniec|Zu den Benediktinerinnen in Staniątki|Zu den Karmelitinnen in Krakau|Sie hatte das Kloster selbst gestiftet und zog dann ein.
+kinga-11|Wer sprach Kinga heilig?|Johannes Paul II.|Pius XII.|Franziskus|Benedikt XVI.|Das geschah am 16. Juni 1999 in Stary Sącz.
+kinga-12|Wann ist der Gedenktag der heiligen Kinga, ein großes Fest im Bergwerk?|Am 24. Juli|Am 4. Dezember|Am 15. August|Am 19. März|Es ist ihr Todestag aus dem Jahr 1292.
+kinga-13|Kinga ist die Schutzpatronin der Salzbergleute.|Die schönste Kapelle des Bergwerks trägt ihren Namen.
+kinga-14|Den ersten Block mit dem Ring soll der Legende nach der Wawel-Drache gespalten haben.|Das waren Bergleute. Der Drache hat eine andere Legende und andere Magenprobleme.
+kinga-15|Kinga und ihr Mann legten ein Keuschheitsgelübde ab.|Daher Bolesławs Beiname: der Schamhafte.
+skarbnik-01|Wer ist Skarbnik, der Schatzmeister?|Der gute Geist des Bergwerks|Der Mann an der Kasse|Ein unterirdischer Drache|Der König der Zwerge|Er bewacht die Salzschätze und warnt die Bergleute.
+skarbnik-02|Was kündigt es an, wenn Skarbnik im Stollen erscheint?|Gefahr|Das Schichtende|Einen hohen Gewinn|Regen über Tage|Ein vernünftiger Bergmann fragte nicht nach, er ging.
+skarbnik-03|Wie sieht Skarbnik nach Meinung der Bergleute aus?|Wie ein Greis mit langem grauem Bart|Wie ein junger Ritter|Wie ein schwarzer Hund|Wie eine Feuerkugel|Er trägt einen dunklen Kapuzenmantel und oft eine Lampe.
+skarbnik-04|Seit wann hat Skarbnik im Bergwerk eine eigene Kammer mit Salzfiguren?|Seit 1968|Seit 1492|Seit 1815|Seit 2015|Bergleute schufen die Figuren. Der Bewohner hatte ein paar Jahrhunderte auf seine Adresse gewartet.
+skarbnik-05|Welches Salzgespenst im weißen Kleid geistert durch die Legenden von Wieliczka?|Bieliczka|Balladyna|Goplana|Świtezianka|Auch Weiße Dame genannt. Sie hat schwarzes Haar und die Geduld eines Steins.
+skarbnik-06|Was schuf Bieliczka, während sie auf ihren geliebten Bergmann wartete?|Salzgebilde und Kristalle|Bestickte Tücher|Klagelieder|Holzspielzeug|So erklärt die Legende den weißen Schmuck an den Wänden.
+skarbnik-07|Was geschah mit Bieliczka, als der Bergmann sie aus dem Bergwerk trug?|Sie zerfiel zu Salz|Sie wurde zur Taube|Sie flog auf einem Besen davon|Sie schlief hundert Jahre|Mit jedem Schritt wurde sie schwerer, und am Ausgang blieb nur Salz.
+skarbnik-08|Wie hieß der Bergmann, der Bieliczka ans Tageslicht tragen wollte?|Michałek|Janko|Waligóra|Schuster Dratewka|Liebe kann schwer sein, diese war es wörtlich.
+skarbnik-09|Welche kleinen Wesen arbeiten in der Strecke Kunegunda mit winzigen Hacken?|Zwerge|Hauselfen|Elfen|Trolle|Die Salzfiguren schuf Anfang des 20. Jahrhunderts der Bergmann Józef Markowski.
+skarbnik-10|Wie heißen die Zwerge von Wieliczka im Buch von Beata Kołodziej?|Soliludki|Kopaczki|Bałwanki|Solniczki|Es ist das Tagebuch eines Zwergs aus dem Land Solilandia.
+skarbnik-11|Wofür belohnt Skarbnik die Bergleute in den Legenden?|Für Ehrlichkeit und ein gutes Herz|Für schnelles Laufen|Für den lautesten Gesang|Für den längsten Bart|Der Junge, der seinen Lohn teilte, fuhr am besten damit.
+skarbnik-12|In den Legenden mag Skarbnik kein Pfeifen, kein Fluchen und keine Gier.|Der Knigge unter Tage ist kurz, aber streng.
+skarbnik-13|Skarbnik ist eine Stelle, die das Bergwerk gerade ausschreibt.|Der Posten ist seit einigen Jahrhunderten besetzt.
+skarbnik-14|Wohin reiste im Jahr 2000 eine Salzfigur von Skarbnik, um für Polen zu werben?|Zur Expo nach Hannover|Zu Olympia nach Sydney|In den Vatikan|Ins Disneyland Paris|Auf so einer Reise braucht eine Salzfigur vor allem trockenes Wetter.
+skarbnik-15|In den Legenden ist Skarbnik manchmal auch Vater.|In einer der Geschichten ist Bieliczka seine Tochter.
+poczatki-01|Was war vor Millionen Jahren dort, wo heute das Bergwerk ist?|Ein Meer|Ein Vulkan|Eine Eiswüste|Ein Tropenwald|Es trocknete aus und ließ das Salz zurück.
+poczatki-02|Wie alt ist das Salz von Wieliczka ungefähr?|Rund 13,5 Millionen Jahre|Rund 13.500 Jahre|Rund 200 Millionen Jahre|Rund 2 Milliarden Jahre|Die Dinosaurier waren längst tot, Menschen gab es noch nicht.
+poczatki-03|In welcher erdgeschichtlichen Epoche entstand das Lager von Wieliczka?|Im Miozän|Im Jura|Im Perm|Im Kambrium|Die meisten anderen polnischen Lager, etwa in Kłodawa, sind viel älter und stammen aus dem Perm.
+poczatki-04|Wie gewannen die Menschen bei Wieliczka Salz, bevor es das Bergwerk gab?|Sie kochten Sole|Sie leckten es von Felsen|Sie sammelten es von Bäumen|Sie holten es aus Venedig|Das Wasser verdampfte, das Salz blieb am Boden des Gefäßes.
+poczatki-05|In welcher Epoche begann das Salzsieden rund um Wieliczka?|In der Jungsteinzeit|In der Eisenzeit|In der Römerzeit|Im Mittelalter|Das war vor etwa sechstausend Jahren.
+poczatki-06|Wo bei Wieliczka fand man die ältesten Salzsiedergeräte Mitteleuropas?|In Barycz|In Tyniec|In Biskupin|In Ojców|Tongefäße, Rinnen und Becken bildeten eine richtige urgeschichtliche Fabrik.
+poczatki-07|Wie hieß Wieliczka in den ältesten Urkunden auf Latein?|Magnum Sal|Alba Longa|Terra Salis|Mare Nostrum|Das bedeutet „Großes Salz“.
+poczatki-08|Von welchen Wörtern kommt der Name Wieliczka?|Großes Salz|Große Zählung|Großer Lech|Langjährige Arbeit|Früher sagte man „Wielka Sól“, später nur noch „Wieliczka“.
+poczatki-09|Wie wurde laut Historikern in Wieliczka das Steinsalz entdeckt?|Beim Brunnengraben|Dank einer alten Schatzkarte|Beim Bau einer Burg|Beim Pflügen eines Feldes|Die Solequellen wurden schwächer, also grub man tiefer, bis der Spaten auf Salz stieß.
+poczatki-10|Wo in Polen entdeckte man Steinsalz früher als in Wieliczka?|In Bochnia|In Kłodawa|In Inowrocław|In Ciechocinek|Das war 1248. Wieliczka folgte einige Jahrzehnte später.
+poczatki-11|Warum hörte man 1724 in Wieliczka mit dem Salzsieden auf?|Das Brennholz ging aus|Die Quellen versiegten|Der Papst verbot es|Die Siederei brannte ab|Unter den Pfannen waren schlicht die Wälder der Umgebung verheizt worden.
+poczatki-12|Wie heißt das Gefäß, in dem Salz gesotten wurde?|Pfanne|Bottich|Retorte|Destillierhelm|Metallpfannen ersetzten im 11. Jahrhundert die Tontöpfe.
+poczatki-13|Das älteste Salz von Wieliczka ist eigentlich ein ausgetrocknetes Meer.|Wer an der Wand leckt, trinkt ein Meer von vor Millionen Jahren. Trocken.
+poczatki-14|Im Lager von Wieliczka liegt das Salz in gleichmäßigen, waagerechten Schichten wie eine Torte.|Die vorrückenden Karpaten falteten es und brachen es in Blöcke.
+poczatki-15|Wie heißt eine der Salzsorten von Wieliczka?|Spiza-Salz|Marmorsalz|Saphirsalz|Perlsalz|Daneben gibt es Grünsalz und Schachtsalz. Jedes hat seinen Namen und seinen Charakter.
+krolewska-kasa-01|Welcher Teil der königlichen Einnahmen kam zur Zeit Kasimirs des Großen aus dem Salz?|Etwa ein Drittel|Etwa ein Hundertstel|Fast alles|Etwa ein Zwanzigstel|Salz bezahlte Burgen, Heer und Universität.
+krolewska-kasa-02|Welcher König gab 1368 das Statut der Krakauer Salinen?|Kasimir der Große|Władysław Jagiełło|Sigismund der Alte|Bolesław der Tapfere|Das Dokument regelte Arbeit, Verwaltung und Salzhandel.
+krolewska-kasa-03|Wie nannte man früher auf Polnisch ein Salzbergwerk oder Salzunternehmen?|Żupa|Huta|Manufaktura|Folwark|Das Museum im Bergwerk heißt bis heute Museum der Krakauer Salinen, Muzeum Żup.
+krolewska-kasa-04|Wer leitete die Saline im Namen des Königs?|Der Żupnik|Der Hetman|Der Mundschenk|Der Burggraf|Er hatte Macht, ein Schloss und sehr viele Fässer zu zählen.
+krolewska-kasa-05|Welche Hochschule wurde aus den Salzeinnahmen mitfinanziert?|Die Krakauer Akademie|Die Universität Padua|Die Akademie Zamość|Die Universität Wien|Studenten haben dem Salzstreuer viel zu verdanken.
+krolewska-kasa-06|Was stiftete Kasimir der Große 1363 den Bergleuten in Wieliczka?|Ein Spital|Ein Theater|Ein Dampfbad|Eine Brauerei|Der Bergbau lieferte ihm Patienten ganz ohne Werbung.
+krolewska-kasa-07|Wann bekam Wieliczka das Stadtrecht?|1290|1025|1410|1569|Verliehen hat es Herzog Przemysł II., der spätere König.
+krolewska-kasa-08|Wie heißt der älteste erhaltene Schacht des Bergwerks aus der Zeit Kasimirs des Großen?|Regis|Daniłowicz|Kościuszko|Górsko|Das ist Latein für „königlich“. Heute beginnt hier die Bergmannsroute.
+krolewska-kasa-09|Nach wem ist der Schacht benannt, an dem die Touristenroute beginnt?|Nach dem Żupnik Daniłowicz|Nach König Sigismund|Nach dem Maler Matejko|Nach General Kościuszko|Mikołaj Daniłowicz leitete das Bergwerk im 17. Jahrhundert.
+krolewska-kasa-10|Wer zeichnete die ersten Karten des Bergwerks Wieliczka?|Martin German|Nikolaus Kopernikus|Veit Stoß|Johannes Hevelius|Er war Schwede, und die Karten erschienen in Danzig. Der König war begeistert.
+krolewska-kasa-11|In wessen Hände fiel das Bergwerk nach der Ersten Teilung Polens?|An Österreich|An Preußen|An Russland|An Schweden|Die kaiserliche Verwaltung dauerte ab 1772 fast 150 Jahre.
+krolewska-kasa-12|In welchem Gebäude in Wieliczka ist heute ein Museum mit einer Salzfass-Sammlung?|Im Salinenschloss|Im Rathaus|In der alten Synagoge|Im Bahnhof|Jahrhundertelang wurde das Bergwerk von hier aus geleitet.
+krolewska-kasa-13|Im alten Polen nannte man Salz manchmal weißes Gold.|Ohne Salz gäbe es im Winter weder Fleisch noch Hering noch Kraut.
+krolewska-kasa-14|Das Bergwerk Wieliczka gehörte von Anfang an dem Kloster Tyniec.|Die Benediktiner hatten Anteile am hiesigen Salz, aber das Bergwerk war ein königliches Unternehmen.
+krolewska-kasa-15|Was schenkte Seweryn Boner den Bergleuten 1534?|Ein Horn|Ein Schwert|Eine Glocke|Eine goldene Spitzhacke|Das Horn der Hauerbruderschaft ist einer der größten Schätze des Museums.
+praca-01|Welche Tiere arbeiteten jahrhundertelang im Bergwerk?|Pferde|Ochsen|Esel|Zughunde|In den 1870er Jahren waren rund fünfhundert von ihnen unter Tage.
+praca-02|Wie hieß die letzte Stute, die im Bergwerk arbeitete?|Baśka|Siwa|Kasztanka|Gwiazda|2002 kam sie nach dreizehn Jahren unter Tage ans Licht.
+praca-03|Wie heißt die Maschine, die Pferde antrieben, indem sie im Kreis liefen?|Göpel|Handmühle|Ankerspill|Windmühle|Auf Polnisch schuftet man bis heute „wie im Göpel“.
+praca-04|Was ist ein „bałwan“ in der polnischen Bergmannssprache?|Ein riesiger Salzblock|Ein fauler Bergmann|Eine kaputte Petroleumlampe|Eine Holzstütze|Das Wort bedeutet auch Schneemann. Dieser wog bis zu zwei Tonnen und hatte keine Möhre.
+praca-05|Warum gab man den Salzblöcken die Form einer Walze?|Damit man sie rollen konnte|Damit sie besser schmeckten|Damit sie schwammen|Passend zu den Säulen des Königs|An der Form sah man auch, ob jemand unterwegs ein Stück abgezwackt hatte.
+praca-06|Was machte ein Walacz?|Salzblöcke rollen|Die Glocke läuten|Die Bergleute wecken|Alte Wände abreißen|Er schob die Blöcke mit einer Stange aus Hainbuche über Holzbohlen.
+praca-07|Wer war der Trybarz?|Der Pferdepfleger und Pferdetreiber|Ein Salzverkäufer|Ein Koch|Ein Schreiber|Er arbeitete mit den Pferden am Göpel. Jemand musste ja aufpassen, dass der Kreis rund blieb.
+praca-08|Wie hieß der Wagen, der im Bergwerk nie bellte?|Ungarischer Hund|Sächsische Katze|Polnischer Fuchs|Tschechischer Wolf|So nannte man einen kleinen vierrädrigen Förderwagen, den Hunt.
+praca-09|Wie nennen polnische Bergleute den Aufzug im Schacht?|Szola|Drezyna|Gondola|Kubeł|Früher fuhr man am Seil ein und klammerte sich an den Sitz und an die Hoffnung.
+praca-10|Wie heißt die Halle, in der die Kleidung der Bergleute an Ketten unter der Decke hängt?|Kaue|Stollen|Lampenstube|Holzkasten|Der beste Schrank der Welt: trocken, luftig, und niemand wühlt in den Taschen.
+praca-11|Womit machten sich Bergleute im 17. Jahrhundert Licht?|Mit Talglämpchen|Mit Glühwürmchen im Glas|Mit Karbidlampen|Mit Pechfackeln|Karbid kam erst um 1900 auf.
+praca-12|Wie heißen die Holzstapel aus Balken, die die Decke stützen?|Holzkästen|Webstühle|Türriegel|Stehpulte|Holz fault im Salz kaum, es wird nur härter.
+praca-13|Welcher Göpeltyp zog Salz aus der größten Tiefe?|Der ungarische|Der polnische|Der sächsische|Der schwedische|Er schaffte über zwei Tonnen und Tiefen von mehr als dreihundert Metern.
+praca-14|Das alte Bergwerk Wieliczka war ein Gefängnis, in das man Verurteilte schickte.|Die Bergleute waren freie Menschen und bekamen Lohn.
+praca-15|In Wieliczka arbeitete die erste bekannte Chirurgin Polens.|Magdalena Bendzisławska erhielt 1697 ein königliches Privileg und behandelte die Bergleute.
+zywioly-01|Welches Gas war im Bergwerk am gefährlichsten, weil es explodierte?|Methan|Sauerstoff|Stickstoff|Helium|Es sammelte sich unter der Decke und wartete auf jemandes Lampe.
+zywioly-02|Wer waren im Bergwerk die „Büßer“?|Bergleute, die Gas abbrannten|Verurteilte Häftlinge|Barfüßige Mönche|Touristen ohne Karte|Sie hießen so, weil sie wie reuige Sünder über den Boden krochen.
+zywioly-03|Warum trugen die Büßer nasse Kleidung?|Um nicht Feuer zu fangen|Um weniger zu wiegen|Um besser zu rutschen|Weil sie nicht rechtzeitig trocken wurde|Dazu hatten sie lange Stangen mit Feuer am Ende und Nerven aus Stahl.
+zywioly-04|Wie heißt die Kammer, in der Salzfiguren die Arbeit der Büßer zeigen?|Spalone (Verbrannt)|Gorące (Heiß)|Popielisko (Asche)|Smolarnia (Pechhütte)|Die Figuren sind seit einem halben Jahrhundert im Dienst, und keine ist ins Schwitzen gekommen.
+zywioly-05|Wer malte den Grubenbrand von 1510 und die Mutigen, die zum Löschen einfuhren?|Jan Matejko|Józef Chełmoński|Jacek Malczewski|Wojciech Gerson|Zu den Rettern gehörten der Żupnik Andrzej Kościelecki und der Bergmeister Seweryn Bethman.
+zywioly-06|Warum konnte in einem Salzbergwerk so viel brennen?|Weil es voller Holz ist|Weil Salz brennbar ist|Weil man dort auch Kohle abbaute|Weil man dort Schießpulver lagerte|Treppen, Stützen, Göpel: Unter Tage stand ein ganzer Wald.
+zywioly-07|Was ist für ein Salzbergwerk gefährlicher als Feuer?|Süßwasser|Frost|Mäuse|Lärm|Wasser löst Salz auf, also Wände, Decke und Boden.
+zywioly-08|In welchem Jahr brach Wasser in den Querschlag Mina ein und bedrohte das ganze Bergwerk?|1992|1945|1978|2010|Über Tage sackten Bahngleise und Gelände am Kloster ab.
+zywioly-09|Warum kam das Bergwerk 1989 auf die Rote Liste des gefährdeten Welterbes?|Feuchtigkeit zerstörte die Figuren|Dort war eine U-Bahn geplant|Der Altar war gestohlen worden|Der Hauptschacht war eingestürzt|Man baute Luftentfeuchter ein, und 1998 wurde es von der Liste gestrichen.
+zywioly-10|Was geschah mit der Salzfigur eines Königs in der ältesten Kapelle?|Sie löste sich fast ganz auf|Eine Kerze setzte sie in Brand|Die Schweden stahlen sie|Die Pferde fraßen sie|Hinter den verwischten Zügen soll August der Starke stecken.
+zywioly-11|Wie holten Bergleute früher das Wasser aus dem Bergwerk?|In Ledersäcken und Kübeln|Durch ein Rohr zur Weichsel|Mit Strohhalmen|Sie froren es ein und trugen das Eis hinaus|Göpel und Pumpen halfen, denn Wasser nahm nie frei.
+zywioly-12|Was wollten die Nazis 1944 in den Kammern von Wieliczka einrichten?|Eine Fabrik für Flugzeugteile|Einen Tresor für Gemälde|Ein Feldlazarett|Ein Chemielabor|Jüdische Häftlinge sollten dort Zwangsarbeit leisten. Die Produktion lief nie an, weil die Front näher rückte.
+zywioly-13|Kochsalz brennt von selbst mit heller Flamme.|Es kann höchstens eine Flamme gelb färben, und das liegt am Natrium.
+zywioly-14|Die Kammer Spalone (Verbrannt) verdankt ihren Namen einem Brand.|1740 vernichteten die Flammen dort alle Holzstützen.
+zywioly-15|Sole aus dem Bergwerk wird noch heute abgepumpt und zu Salz verarbeitet.|Man darf ein Bergwerk nicht mit Wasser allein lassen, also entsteht nebenbei Siedesalz.
+kaplica-01|Woraus besteht der Boden der Kapelle der heiligen Kinga?|Aus Salz|Aus Marmor|Aus Eichenholz|Aus Granit|Er sieht aus wie Steinplatten, ist aber ein einziger behauener Fels.
+kaplica-02|In welcher Tiefe liegt die Kapelle der heiligen Kinga?|101 Meter|14 Meter|327 Meter|500 Meter|Gebete haben es von hier etwas weiter zum Himmel als aus anderen Kirchen.
+kaplica-03|Wer begann mit dem Bau der Kapelle der heiligen Kinga?|Der Bergmann Józef Markowski|Veit Stoß|Stanisław Wyspiański|Bartolommeo Berrecci|Später arbeiteten hier sein Bruder Tomasz und Antoni Wyrodek. Keiner hatte Bildhauerei an einer Akademie studiert.
+kaplica-04|In welchem Jahrhundert begann man mit der Kapelle der heiligen Kinga?|Im 19.|Im 14.|Im 16.|Im 21.|Die Arbeiten begannen 1896 und dauerten Jahrzehnte.
+kaplica-05|Wessen berühmtes Gemälde wurde an der Kapellenwand in Salz nachgebildet?|Das von Leonardo da Vinci|Das von Michelangelo|Das von Rembrandt|Das von Vermeer|„Das letzte Abendmahl“ schuf Antoni Wyrodek.
+kaplica-06|Womit sind die Kronleuchter in der Kapelle der heiligen Kinga geschmückt?|Mit Salzkristallen|Mit Bernstein|Mit Eis|Mit Glas aus Murano|Das Salz musste erst gereinigt werden, damit es wie Glas glänzt.
+kaplica-07|Wie viele Kristalle hat der größte Kronleuchter der Kapelle ungefähr?|Zweieinhalbtausend|Hundert|Eine halbe Million|Vierzig|Sie mit Wasser zu putzen schlägt kein vernünftiger Mensch vor.
+kaplica-08|Wessen Salzdenkmal von 1999 steht in der Kapelle der heiligen Kinga?|Das von Johannes Paul II.|Das von Józef Piłsudski|Das von Frédéric Chopin|Das von Kasimir dem Großen|Es gilt als das einzige Denkmal dieses Papstes aus Salz auf der Welt.
+kaplica-09|Wie heißt die älteste erhaltene Kapelle des Bergwerks aus dem späten 17. Jahrhundert?|Antoniuskapelle|Florianskapelle|Barbarakapelle|Christophoruskapelle|Die Feuchtigkeit hat ihre Figuren über die Jahrhunderte rund gelutscht wie Bonbons.
+kaplica-10|Welcher berühmte Gottesdienst findet an Heiligabend in der Kapelle der heiligen Kinga statt?|Die Christmette|Die Auferstehungsmesse|Die Fastenandacht|Die Roratemesse|Die Akustik ist so gut, dass es hier auch Konzerte gibt.
+kaplica-11|Warum heißt die Kapelle des Heiligen Kreuzes manchmal wandernde Kapelle?|Ihr Altar wurde umgesetzt|Man stellte sie auf Räder|Sie rutscht langsam ab|Pilger haben sie gebaut|Bergleute hatten keine Zeit für weite Wege, also kam die Kapelle zu ihnen.
+kaplica-12|Wie hoch ist die Kapelle der heiligen Kinga an der höchsten Stelle?|Etwa 12 Meter|Etwa 4 Meter|Etwa 36 Meter|Etwa 60 Meter|Außerdem ist sie 54 Meter lang, länger als manche Kirche über Tage.
+kaplica-13|In der Kapelle der heiligen Kinga kann man heiraten.|Von Tränen verlaufene Wimperntusche ist dann doppelt salzig.
+kaplica-14|Karol Wojtyła besuchte das Bergwerk auch als Papst.|Er war als junger Mann und als Geistlicher hier, aber nicht nach seiner Wahl zum Papst.
+kaplica-15|Die größten Skulpturen in der Kapelle der heiligen Kinga schufen Bergleute und keine Meister aus dem Ausland.|Sie arbeiteten nach Feierabend in dem Material, das sie am besten kannten.
+krysztaly-01|Welche Form haben Salzkristalle?|Würfel|Kugeln|Sterne|Lange Nadeln|Schau mit einer Lupe in den Salzstreuer: lauter kleine Schachteln.
+krysztaly-02|Wie heißt das Mineral, aus dem Steinsalz besteht?|Halit|Quarz|Calcit|Gips|Der Name kommt vom griechischen Wort für Salz.
+krysztaly-03|Wie lautet die chemische Formel von Kochsalz?|=|Natrium und Chlor sind einzeln gefährlich. Zusammen landen sie in der Suppe.
+krysztaly-04|Wie heißen die Grotten im Bergwerk, die für normale Touristen gesperrt sind, weil dort riesige Kristalle wachsen?|Kristallgrotten|Schneegrotten|Smaragdgrotten|Moosgrotten|Sie sind ein Naturschutzgebiet. Der Atem einer Reisegruppe könnte ihnen schaden.
+krysztaly-05|In welchem Jahrhundert stieß man auf die erste Kristallgrotte?|Im 19.|Im 13.|Im 17.|Im 21.|Zuerst zerlegte man sie zu Andenken, erst danach kam die Vernunft.
+krysztaly-06|Wie heißen die dünnen, fadenartigen Salzausblühungen an den Wänden?|Haare der heiligen Kinga|Bart des Skarbnik|Schnurrbart des Żupnik|Wimpern der Bieliczka|Sie zerbröseln bei Berührung, also bewundert man sie mit den Augen.
+krysztaly-07|Welches „Gemüse“ wächst an den Wänden von Wieliczka?|Blumenkohl|Möhre|Kürbis|Spargel|So nennen Bergleute die knubbeligen Salzgebilde. Es gibt auch Salznudeln und Tannenbäumchen.
+krysztaly-08|Warum sind die Salzwände des Bergwerks dunkelgrau und nicht weiß?|Das Salz ist verunreinigt|Die Lampen haben sie verschmutzt|Man hat sie gestrichen|Sie spiegeln die Farbe der Kleidung|Viele Beimengungen sind es nicht, aber genug, dass es wie Granit aussieht.
+krysztaly-09|Was wird im unterirdischen Kurzentrum behandelt?|Atemwegserkrankungen|Kurzsichtigkeit|Knochenbrüche|Höhenangst|Menschen mit Asthma und Allergien atmen dort fast pollenfreie Luft.
+krysztaly-10|Wie heißt die Behandlung tief unter der Erde, die in Wieliczka erfunden wurde?|Subterraneotherapie|Kryotherapie|Balneoakustik|Geomantie|Das erste Sanatorium öffnete 1964. Schon das Aussprechen ist eine Atemübung.
+krysztaly-11|Welcher Arzt verordnete in Wieliczka schon im 19. Jahrhundert Salzbäder?|Feliks Boczkowski|Tytus Chałubiński|Ludwik Zamenhof|Henryk Jordan|Ihm fiel auf, dass Bergleute seltener lungenkrank waren. Heute hat er im Bergwerk eine eigene Kammer.
+krysztaly-12|Welche Temperatur herrscht auf der Touristenroute das ganze Jahr?|Etwa 15 Grad|Etwa 0 Grad|Etwa 28 Grad|Dieselbe wie über Tage|Ein Pullover ist selbst im Juli nützlich.
+krysztaly-13|Was ist ein Gradierwerk?|Ein Bau, an dem Sole herabrieselt|Eine Kammer zum Lampentrocknen|Eine Holzbrücke über einen See|Ein Fitnessraum für Bergleute|Das von Wieliczka steht seit Ende 2014 über Tage, und die Luft daneben riecht nach Meer.
+krysztaly-14|Salzkristalle lösen sich in Wasser auf.|Deshalb ist Wasser im Bergwerk ein ungebetener Gast.
+krysztaly-15|Touristen dürfen legal Kristalle als Andenken von den Wänden schlagen.|Salz als Andenken gibt es im Laden. Das ist gesünder für die Decke.
+goscie-01|Welcher Astronom soll das Bergwerk als einer der ersten Gäste besucht haben?|Nikolaus Kopernikus|Johannes Hevelius|Galileo Galilei|Johannes Kepler|Er soll um 1493 hier gewesen sein, als Student aus Krakau.
+goscie-02|Woraus ist das große Kopernikus-Denkmal im Bergwerk?|Aus Salz|Aus Bronze|Aus Lindenholz|Aus Beton|Es entstand zum fünfhundertsten Geburtstag des Astronomen im Jahr 1973.
+goscie-03|Welcher deutsche Dichter besuchte Wieliczka 1790?|Johann Wolfgang Goethe|Heinrich Heine|Friedrich Schiller|Rainer Maria Rilke|Er kam mit dem Herzog von Weimar, deshalb steht sein Denkmal in der Weimar-Kammer.
+goscie-04|Welcher Komponist besuchte das Bergwerk im Juli 1829?|Frédéric Chopin|Franz Liszt|Stanisław Moniuszko|Ludwig van Beethoven|Er war 19 und hatte gerade sein Studium beendet.
+goscie-05|Welcher Marschall hat im Bergwerk eine Kammer mit zwei Seen und einem Tunnel?|Józef Piłsudski|Edward Rydz-Śmigły|Ferdinand Foch|Józef Poniatowski|Früher fuhren Touristen dort mit dem Boot.
+goscie-06|Welcher Heilige, Patron der Ertrinkenden, bewacht die Seen in der Piłsudski-Kammer?|Johannes Nepomuk|Florian|Martin von Tours|Ägidius|Der Patron für Hochwasser und Brücken passt perfekt an einen See.
+goscie-07|Als wer gab sich Erzherzog Franz Karl der Erzählung nach beim Besuch im Bergwerk aus?|Als einfacher Bergmann|Als Führer|Als Pferd|Als Skarbnik|Er füllte eigenhändig ein Fass mit Salz, und das Fass wurde als Andenken aufbewahrt.
+goscie-08|Welche Unterhaltung bot man im 19. Jahrhundert wichtigen Gästen im Bergwerk?|Feuerwerk unter Tage|Stierkämpfe|Eine Löwenschau|Ballonrennen|Es gab auch ein Orchester, Bootsfahrten und eine Seilfahrt namens Teufelsritt.
+goscie-09|Womit fuhren Besucher ab 1868 durch das Bergwerk?|Mit einer Pferdebahn|Mit Fahrrädern|Mit einer elektrischen Straßenbahn|In Sänften|Sie hatte sogar einen eigenen unterirdischen Bahnhof, benannt nach Gołuchowski.
+goscie-10|Welcher Schriftsteller beschrieb nach einem Besuch in Wieliczka das Labyrinth in „Pharao“?|Bolesław Prus|Henryk Sienkiewicz|Stefan Żeromski|Władysław Reymont|Er war 1878 hier. Ägypten fiel ihm in Kleinpolen ein.
+goscie-11|Welcher Film von Juliusz Machulski wurde teilweise im Bergwerk Wieliczka gedreht?|„Sexmission“|„Vabank“|„Kiler“|„Vinci“|Die unterirdische Welt der Zukunft lag hundert Meter unter Kleinpolen.
+goscie-12|Die Zwillinge aus den Harry-Potter-Filmen besuchten das Bergwerk mit einer Reisesendung.|James und Oliver Phelps spielten Fred und George. Diesmal ist nichts explodiert.
+goscie-13|Chopin gab im Bergwerk ein Konzert auf einem Klavier aus Salz.|Er war nur Tourist. Dafür begleitet seine Musik heute die Lichtshows.
+goscie-14|Seit wann gibt es Bücher, in die sich Gäste des Bergwerks eintrugen?|Seit 1774|Seit 1290|Seit 1945|Seit 1601|Sie gehören zu den ältesten „Bewertungsseiten“ im Tourismus. Sterne vergab niemand.
+goscie-15|Welcher Tennisstar steht auf der Gästeliste des Bergwerks?|Venus Williams|Martina Hingis|Monica Seles|Steffi Graf|Außerdem George Bush senior, Jim Carrey und Danny DeVito.
+rekordy-01|Wie viele Kilometer Gänge hat das Bergwerk insgesamt?|Etwa 245|Etwa 25|Etwa 60|Etwa 2000|Das ist ungefähr die Luftlinie von Krakau nach Warschau.
+rekordy-02|Wie viel vom Bergwerk sehen Touristen?|Etwa 2 Prozent|Etwa die Hälfte|Fast alles|Etwa 20 Prozent|Der Rest bleibt den Bergleuten, Skarbnik und der Fantasie.
+rekordy-03|Wie viele Meter tief ist das Bergwerk an der tiefsten Stelle?|327|64|135|1200|Der Eiffelturm ist nur ein paar Meter höher.
+rekordy-04|Wie viele Sohlen hat das Bergwerk?|Neun|Drei|Fünf|Zwanzig|Touristen kommen höchstens bis zur dritten.
+rekordy-05|Wie viele Stufen geht man auf der Touristenroute ungefähr?|Achthundert|Hundert|Dreitausend|Dreißig|Fast die Hälfte kommt gleich am Anfang. Zum Glück geht es abwärts.
+rekordy-06|Wie kommen Touristen nach der Besichtigung wieder nach oben?|Mit dem Förderkorb|Über die Treppe|Auf einem Rollsteig|Mit der Seilbahn|Es geht schnell, eng und dunkel zu, ganz nach Tradition.
+rekordy-07|Auf welche Liste kam das Bergwerk 1978 zusammen mit der Krakauer Altstadt?|UNESCO-Welterbe|Sieben neue Wunder Polens|Guinness-Rekorde|Tiefste Höhlen der Welt|Es gehörte zu den ersten zwölf Orten aus aller Welt.
+rekordy-08|Womit fuhr Mateusz Kusznierewicz 2004 über den unterirdischen See?|Mit einem Surfbrett mit Segel|Mit einem Segelschiff|Mit einem Jetski|Mit einem Kajak aus Salz|Für den Wind sorgten große Ventilatoren.
+rekordy-09|Welches Fluggerät stieg in der Staszic-Kammer auf?|Ein Ballon|Ein Hubschrauber|Ein Segelflugzeug|Ein Luftschiff mit Orchester|Der Pilot Mirosław Rękas stieg gut zwei Meter hoch. Für den Rekord reichte das.
+rekordy-10|Was wagte jemand in der Staszic-Kammer als erster Mensch unter Tage?|Einen Bungeesprung|Einen Fallschirmsprung|Eine Motorradfahrt an der Steilwand|Einen Tauchgang im Schaum|Die Kammer ist rund 36 Meter hoch, also musste das Seil kurz sein.
+rekordy-11|Warum braucht ein Taucher in einem Salzsee zusätzliche Gewichte?|Weil Salzwasser ihn hochdrückt|Weil dort eine starke Strömung ist|Weil das Wasser heiß ist|Weil es unter Tage keine Schwerkraft gibt|Im See der Barącz-Kammer brauchte man über dreißig Kilogramm.
+rekordy-12|Wie viel Salz ist in einem Liter Wasser aus dem See der Barącz-Kammer gelöst?|Etwa 320 Gramm|Etwa 35 Gramm|Etwa 3 Gramm|Etwa 2 Kilogramm|Das ist fast so viel, wie Wasser überhaupt aufnehmen kann.
+rekordy-13|In Wieliczka wird bis heute in großem Stil Salz abgebaut.|Der industrielle Abbau endete 1996. Die Bergleute kümmern sich jetzt um das Denkmal.
+rekordy-14|In die Hohlräume des Bergwerks würden drei Cheops-Pyramiden passen.|Rund 7,5 Millionen Kubikmeter wurden ausgehöhlt. Der Pharao wäre neidisch.
+rekordy-15|In der unterirdischen Kammer Warszawa fanden Bälle und Boxkämpfe statt.|Zum Glück meistens an verschiedenen Tagen.
+sol-na-swiecie-01|Was reicht man Gästen in Polen zur Begrüßung neben Brot?|Salz|Honig|Milch|Butter|Auch Brautpaare bekommen es, damit das Leben Geschmack hat.
+sol-na-swiecie-02|In was verwandelte sich in der Bibel Lots Frau?|In eine Salzsäule|In einen Stein|In einen Olivenbaum|In einen Vogel|Sie drehte sich um, obwohl die Anweisung klar war.
+sol-na-swiecie-03|Welches Wort geht auf den lateinischen Namen für Salz zurück?|Salat|Salon|Saldo|Salamander|Es hieß so viel wie „gesalzen“, denn die Römer salzten ihr Grünzeug.
+sol-na-swiecie-04|Wo liegt der Salar de Uyuni, die größte Salzwüste der Welt?|In Bolivien|In Chile|In Mexiko|In Namibia|Nach dem Regen wird er zum größten Spiegel der Erde.
+sol-na-swiecie-05|Wer führte 1930 den Salzmarsch ans Meer an?|Mahatma Gandhi|Nelson Mandela|Martin Luther King|Fidel Castro|Er protestierte gegen das britische Monopol. Er hob eine Handvoll Salz auf und erschütterte ein Weltreich.
+sol-na-swiecie-06|Wie hieß die verhasste Salzsteuer im alten Frankreich?|Gabelle|Sauvignon|Corvée|Dime royale|Die Revolution schaffte sie ab, doch später kam sie noch einmal zurück.
+sol-na-swiecie-07|Aus welchem Land kommt das rosa „Himalaya“-Salz?|Aus Pakistan|Aus Nepal|Aus China|Aus Tibet|Man baut es vor allem im Bergwerk Khewra ab. Die Farbe kommt vom Eisen.
+sol-na-swiecie-08|Wer schuf das goldene Salzfass, das 2003 aus einem Wiener Museum gestohlen wurde?|Benvenuto Cellini|Gian Lorenzo Bernini|Donatello|Carl Fabergé|Es tauchte 2006 wieder auf, im Wald vergraben in einer Bleikiste.
+sol-na-swiecie-09|Wie heißt das feine Salz, das in Frankreich von Hand von der Wasseroberfläche geschöpft wird?|=|Das heißt „Salzblume“. Der Preis blüht ebenfalls.
+sol-na-swiecie-10|Wonach riecht das indische Schwarzsalz Kala Namak?|Nach Ei|Nach Rosen|Nach Vanille|Nach Lagerfeuer|Das liegt an Schwefelverbindungen. Veganer machen damit „Rührei“ aus Tofu.
+sol-na-swiecie-11|Welche österreichische Stadt hat Salz im Namen?|=|Die Stadt wurde durch den Salzhandel reich. Man hört es ihr noch an.
+sol-na-swiecie-12|Was tun Sumoringer vor dem Kampf?|Salz streuen|Einen Löffel Salz essen|Sich auf einen Salzblock stellen|In Sole baden|Das Salz soll den Ring von bösen Kräften reinigen.
+sol-na-swiecie-13|Warum streut man im Winter Salz auf die Straßen?|Weil Salzwasser später gefriert|Weil es selbst heiß ist|Weil es Schnee zu harten Kugeln klebt|Weil sein Geruch Eis vertreibt|Bei sehr strengem Frost funktioniert der Trick nicht mehr.
+sol-na-swiecie-14|Das meiste Salz der Welt verbrauchen Köche.|Am meisten nimmt die chemische Industrie, zum Beispiel für Chlor und Soda.
+sol-na-swiecie-15|Wer in Polen mit einem Freund ein Fass Salz gegessen hat, kennt ihn schon sehr lange.|Bei den empfohlenen fünf Gramm am Tag würde das Jahrzehnte dauern.
+barborka-01|Wann feiern die polnischen Bergleute ihr Fest?|Am 4. Dezember|Am 24. Juli|Am 1. Mai|Am 11. November|Das ist die Barbórka, der Tag der heiligen Barbara.
+barborka-02|Mit welchem Gruß begrüßen sich polnische Bergleute?|Szczęść Boże (Gott gebe Glück)|Ahoj (Ahoi)|Czuwaj (Allzeit bereit)|Stopy wody pod kilem (Mast- und Schotbruch)|Unter Tage hören ihn auch Touristen, also antwortet man höflich.
+barborka-03|Wie grüßen sich Bergleute in Deutschland?|Glück auf|Guten Rutsch|Prost|Petri Heil|Der Wunsch: Die Ader möge sich auftun und der Bergmann wieder hinaufkommen.
+barborka-04|Was ist das Wichtigste an der Paradekopfbedeckung eines Bergmanns?|Der Federbusch|Die Strohkrempe|Das Glöckchen|Die Taschenlampe|Die Mütze heißt Tschako. In der Kapelle von Wieliczka sind die Federn rot.
+barborka-05|Welche Werkzeuge zeigt das Bergbauzeichen?|Gekreuzte Hämmer|Zwei Hacken und eine Lampe|Schaufel und Eimer|Amboss und Zange|Genau genommen sind es Schlägel und Eisen, also ein Meißel am Stiel.
+barborka-06|Was stellte man am Barbaratag ins Wasser, damit es zu Weihnachten blühte?|Einen Kirschzweig|Eine Roggenähre|Eine Tulpenzwiebel|Einen Tannenzweig|Blühte er rechtzeitig, bedeutete das Glück und für ledige Mädchen eine Hochzeit.
+barborka-07|Wie heißt der Brauch in Wieliczka, bei dem eine rußige Gestalt Passanten beschmiert?|Siuda Baba|Śmigus-dyngus|Turoń|Herody|Er findet am Ostermontag statt, nur in Wieliczka und Umgebung.
+barborka-08|Wer spielt die Siuda Baba?|Ein Junggeselle|Die älteste Oma der Stadt|Der Bürgermeister|Ein heiratsfähiges Mädchen|Seit Jahren ziehen nur ledige Männer im Umzug mit.
+barborka-09|Wen suchte die Priesterin in der Legende der Siuda Baba?|Ihre Nachfolgerin|Einen verlorenen Ring|Ein entlaufenes Pferd|Einen Ehemann|Sie hütete ein heiliges Feuer und konnte sich nicht einmal waschen. Freiwillige waren rar.
+barborka-10|Wie heißt das Männerfest der Bergleute mit Liedern und zwei „Tafeln“?|Bierschänke (Karczma piwna)|Junggesellinnenabend|Erntedankfest|Schlittenpartie|Die Frauen haben ihr eigenes Fest, den Comber babski.
+barborka-11|Seit wann spielt die Bergkapelle von Wieliczka als festes Orchester?|Seit 1830|Seit etwa 1500|Seit 1978|Seit 1945|Zuerst unterhielt sie Touristen beim Rundgang, vielleicht der erste Soundtrack zu einem Bergwerk.
+barborka-12|Welcher Heilige beschützte die Bergleute von Wieliczka, bevor sie Kinga verehrten?|Klemens|Valentin|Patrick|Andreas|Bis heute ist er Patron der Pfarrei in Wieliczka.
+barborka-13|Die heilige Barbara beschützt auch Seeleute und Artilleristen.|Sie übernimmt die Berufe, in denen etwas explodieren oder untergehen kann.
+barborka-14|Bergmännische Ehrengrade werden meist zur Barbórka verliehen.|Zur Uniform gehört auch ein Ehrensäbel, keine Spitzhacke.
+barborka-15|Verschüttetes Salz bringt dem Aberglauben nach Geld.|Es bedeutet Streit. Helfen soll eine Prise, die man über die linke Schulter wirft.
